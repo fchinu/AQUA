@@ -1,0 +1,1345 @@
+{
+    "internal-dpl-clock": "",
+    "internal-dpl-aod-spawner": "",
+    "internal-dpl-aod-index-builder": "",
+    "tracks-extra-v002-converter": {
+        "processV000ToV002": "false",
+        "processV001ToV002": "true"
+    },
+    "tracks-extra-spawner": "",
+    "eventselection-run3": {
+        "timestamp": {
+            "verbose": "false",
+            "fatalOnInvalidTimestamp": "false",
+            "rct-path": "RCT\/Info\/RunInformation",
+            "orbit-reset-path": "CTP\/Calib\/OrbitReset",
+            "isRun2MC": "-1"
+        },
+        "bcselOpts": {
+            "amIneeded": "-1",
+            "triggerBcShift": "0",
+            "ITSROFrameStartBorderMargin": "-1",
+            "ITSROFrameEndBorderMargin": "-1",
+            "TimeFrameStartBorderMargin": "-1",
+            "TimeFrameEndBorderMargin": "-1",
+            "checkRunDurationLimits": "false",
+            "maxInactiveChipsPerLayer": {
+                "values": [
+                    "8",
+                    "8",
+                    "8",
+                    "111",
+                    "111",
+                    "195",
+                    "195"
+                ]
+            },
+            "NumberOfOrbitsPerTF": "-1"
+        },
+        "evselOpts": {
+            "amIneeded": "-1",
+            "muonSelection": "0",
+            "maxDiffZvtxFT0vsPV": "3",
+            "isMC": "-1",
+            "confSigmaBCforHighPtTracks": "4",
+            "TimeIntervalForOccupancyCalculationMin": "-40",
+            "TimeIntervalForOccupancyCalculationMax": "100",
+            "TimeRangeVetoOnCollStrict": "10",
+            "TimeRangeVetoOnCollNarrow": "0.25",
+            "FT0CamplPerCollCutVetoOnCollInTimeRange": "8000",
+            "FT0CamplPerCollCutVetoOnCollInROF": "5000",
+            "EpsilonVzDiffVetoInROF": "0.300000012",
+            "UseWeightsForOccupancyEstimator": "true",
+            "NumberOfOrbitsPerTF": "-1",
+            "VzDiffNsigma": "3",
+            "VzDiffMargin": "0.200000003"
+        },
+        "lumiOpts": {
+            "amIneeded": "-1"
+        },
+        "ccdburl": "http:\/\/alice-ccdb.cern.ch"
+    },
+    "propagation-service": {
+        "ccdburl": "http:\/\/alice-ccdb.cern.ch",
+        "ccdb": {
+            "ccdb-url": "http:\/\/alice-ccdb.cern.ch",
+            "lutPath": "GLO\/Param\/MatLUTInner",
+            "grpmagPath": "GLO\/Config\/GRPMagField",
+            "grpPath": "GLO\/GRP\/GRP",
+            "mVtxPath": "GLO\/Calib\/MeanVertex"
+        },
+        "enabledTables": {
+            "labels_rows": [
+                "V0Indices",
+                "V0CoresBase",
+                "V0Covs",
+                "CascIndices",
+                "KFCascIndices",
+                "TraCascIndices",
+                "StoredCascCores",
+                "StoredKFCascCores",
+                "StoredTraCascCores",
+                "CascCovs",
+                "KFCascCovs",
+                "TraCascCovs",
+                "V0TrackXs",
+                "CascTrackXs",
+                "CascBBs",
+                "V0DauCovs",
+                "V0DauCovIUs",
+                "V0TraPosAtDCAs",
+                "V0TraPosAtIUs",
+                "V0Ivanovs",
+                "McV0Labels",
+                "V0MCCores",
+                "V0CoreMCLabels",
+                "V0MCCollRefs",
+                "McCascLabels",
+                "McKFCascLabels",
+                "McTraCascLabels",
+                "McCascBBTags",
+                "CascMCCores",
+                "CascCoreMCLabels",
+                "CascMCCollRefs",
+                "CascToTraRefs",
+                "CascToKFRefs",
+                "TraToCascRefs",
+                "KFToCascRefs",
+                "V0FoundTags",
+                "CascFoundTags"
+            ],
+            "labels_cols": [
+                "enable"
+            ],
+            "values": [
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ]
+            ]
+        },
+        "deduplicationAlgorithm": "1",
+        "useV0BufferForCascades": "false",
+        "mc_findableMode": "0",
+        "refitWithMaterialCorrection": "false",
+        "v0BuilderOpts": {
+            "generatePhotonCandidates": "false",
+            "moveTPCOnlyTracks": "true",
+            "minCrossedRows": "50",
+            "dcanegtopv": "0.0500000007",
+            "dcapostopv": "0.0500000007",
+            "v0cospa": "0.94999999999999996",
+            "dcav0dau": "1",
+            "v0radius": "0.899999976",
+            "maxDaughterEta": "5",
+            "mc_populateV0MCCoresSymmetric": "true",
+            "mc_populateV0MCCoresAsymmetric": "false",
+            "mc_treatPiToMuDecays": "true",
+            "mc_rapidityWindow": "0.5",
+            "mc_keepOnlyPhysicalPrimary": "false",
+            "mc_addGeneratedK0Short": "true",
+            "mc_addGeneratedLambda": "true",
+            "mc_addGeneratedAntiLambda": "true",
+            "mc_addGeneratedGamma": "false",
+            "mc_addGeneratedGammaMakeCollinear": "true",
+            "mc_findableDetachedV0": "false"
+        },
+        "cascadeBuilderOpts": {
+            "useCascadeMomentumAtPrimVtx": "false",
+            "minCrossedRows": "50",
+            "dcabachtopv": "0.0500000007",
+            "cascradius": "0.899999976",
+            "casccospa": "0.949999988",
+            "dcacascdau": "1",
+            "lambdaMassWindow": "0.00999999978",
+            "maxDaughterEta": "5",
+            "kfTuneForOmega": "false",
+            "kfConstructMethod": "2",
+            "kfUseV0MassConstraint": "true",
+            "kfUseCascadeMassConstraint": "false",
+            "kfDoDCAFitterPreMinimV0": "true",
+            "kfDoDCAFitterPreMinimCasc": "true",
+            "mc_populateCascMCCoresSymmetric": "true",
+            "mc_populateCascMCCoresAsymmetric": "false",
+            "mc_addGeneratedXiMinus": "true",
+            "mc_addGeneratedXiPlus": "true",
+            "mc_addGeneratedOmegaMinus": "true",
+            "mc_addGeneratedOmegaPlus": "true",
+            "mc_treatPiToMuDecays": "true",
+            "mc_rapidityWindow": "0.5",
+            "mc_keepOnlyPhysicalPrimary": "false",
+            "mc_findableDetachedCascade": "false"
+        },
+        "preSelectOpts": {
+            "preselectOnlyDesiredV0s": "false",
+            "preselectOnlyDesiredCascades": "false",
+            "lifetimeCut": {
+                "labels_rows": "",
+                "labels_cols": [
+                    "lifetimeCutK0S",
+                    "lifetimeCutLambda",
+                    "lifetimeCutXi",
+                    "lifetimeCutOmega"
+                ],
+                "values": [
+                    [
+                        "20",
+                        "60",
+                        "40",
+                        "20"
+                    ]
+                ]
+            },
+            "massCutPhoton": "0.300000012",
+            "massCutK0": {
+                "labels_rows": "",
+                "labels_cols": [
+                    "constant",
+                    "linear",
+                    "expoConstant",
+                    "expoRelax"
+                ],
+                "values": [
+                    [
+                        "0.00281882007",
+                        "0.00114057004",
+                        "0.00172138005",
+                        "0.500262022"
+                    ]
+                ]
+            },
+            "massCutLambda": {
+                "labels_rows": "",
+                "labels_cols": [
+                    "constant",
+                    "linear",
+                    "expoConstant",
+                    "expoRelax"
+                ],
+                "values": [
+                    [
+                        "0.00117517996",
+                        "0.000124098995",
+                        "0.00547936978",
+                        "0.308008999"
+                    ]
+                ]
+            },
+            "massCutXi": {
+                "labels_rows": "",
+                "labels_cols": [
+                    "constant",
+                    "linear",
+                    "expoConstant",
+                    "expoRelax"
+                ],
+                "values": [
+                    [
+                        "0.00143209996",
+                        "0.000203560994",
+                        "0.00243186997",
+                        "0.799668014"
+                    ]
+                ]
+            },
+            "massCutOm": {
+                "labels_rows": "",
+                "labels_cols": [
+                    "constant",
+                    "linear",
+                    "expoConstant",
+                    "expoRelax"
+                ],
+                "values": [
+                    [
+                        "0.00143209996",
+                        "0.000203560994",
+                        "0.00243186997",
+                        "0.799668014"
+                    ]
+                ]
+            },
+            "massWindownumberOfSigmas": "20",
+            "massWindowSafetyMargin": "0.00100000005",
+            "maxTPCpidNsigma": "5"
+        },
+        "trackTuner": {
+            "debugInfo": "false",
+            "updateTrackDCAs": "false",
+            "updateTrackCovMat": "false",
+            "updateCurvature": "false",
+            "updateCurvatureIU": "false",
+            "updatePulls": "false",
+            "isInputFileFromCCDB": "false",
+            "pathInputFile": "",
+            "nameInputFile": "",
+            "pathFileQoverPt": "",
+            "nameFileQoverPt": "",
+            "usePvRefitCorrections": "false",
+            "qOverPtMC": "-1",
+            "qOverPtData": "-1",
+            "nPhiBins": "0",
+            "autoDetectDcaCalib": "false"
+        },
+        "trackPropagation": {
+            "minPropagationDistance": "5",
+            "useTrackTuner": "false",
+            "useTrkPid": "false",
+            "fillTrackTunerTable": "false",
+            "trackTunerConfigSource": "1",
+            "trackTunerParams": "debugInfo=0|updateTrackDCAs=1|updateTrackCovMat=1|updateCurvature=0|updateCurvatureIU=0|updatePulls=0|isInputFileFromCCDB=1|pathInputFile=Users\/m\/mfaggin\/test\/inputsTrackTuner\/PbPb2022|nameInputFile=trackTuner_DataLHC22sPass5_McLHC22l1b2_run529397.root|pathFileQoverPt=Users\/h\/hsharma\/qOverPtGraphs|nameFileQoverPt=D0sigma_Data_removal_itstps_MC_LHC22b1b.root|usePvRefitCorrections=0|qOverPtMC=-1.|qOverPtData=-1.",
+            "axisPtQA": {
+                "values": [
+                    "0",
+                    "0",
+                    "0.10000000149011612",
+                    "0.20000000298023224",
+                    "0.30000001192092896",
+                    "0.4000000059604645",
+                    "0.5",
+                    "0.6000000238418579",
+                    "0.699999988079071",
+                    "0.800000011920929",
+                    "0.8999999761581421",
+                    "1",
+                    "1.100000023841858",
+                    "1.2000000476837158",
+                    "1.2999999523162842",
+                    "1.399999976158142",
+                    "1.5",
+                    "1.600000023841858",
+                    "1.7000000476837158",
+                    "1.7999999523162842",
+                    "1.899999976158142",
+                    "2",
+                    "2.200000047683716",
+                    "2.4000000953674316",
+                    "2.5999999046325684",
+                    "2.799999952316284",
+                    "3",
+                    "3.200000047683716",
+                    "3.4000000953674316",
+                    "3.5999999046325684",
+                    "3.799999952316284",
+                    "4",
+                    "4.400000095367432",
+                    "4.800000190734863",
+                    "5.199999809265137",
+                    "5.599999904632568",
+                    "6",
+                    "6.5",
+                    "7",
+                    "7.5",
+                    "8",
+                    "9",
+                    "10",
+                    "11",
+                    "12",
+                    "13",
+                    "14",
+                    "15",
+                    "17",
+                    "19",
+                    "21",
+                    "23",
+                    "25",
+                    "30",
+                    "35",
+                    "40",
+                    "50"
+                ]
+            }
+        },
+        "processRealData": "true",
+        "processMonteCarlo": "false",
+        "processRealDataWithPID": "false",
+        "processMonteCarloWithPID": "false"
+    },
+    "track-selection": {
+        "isRun3": "true",
+        "produceTable": "-1",
+        "produceFBextendedTable": "-1",
+        "compatibilityIU": "false",
+        "itsMatching": "1",
+        "dcaSetup": "0",
+        "ptMin": "0.100000001",
+        "ptMax": "1e+10",
+        "etaMin": "-0.8",
+        "etaMax": "0.8"
+    },
+    "mult-cent-table": {
+        "enabledTables": {
+            "labels_rows": [
+                "FV0Mults",
+                "FV0AOuterMults",
+                "FT0Mults",
+                "FDDMults",
+                "ZDCMults",
+                "TrackletMults",
+                "TPCMults",
+                "PVMults",
+                "MultsExtra",
+                "MultSelections",
+                "FV0MultZeqs",
+                "FT0MultZeqs",
+                "FDDMultZeqs",
+                "PVMultZeqs",
+                "GlobalMultZeqs",
+                "MFTMultZeqs",
+                "MultMCExtras",
+                "Mult2MCExtras",
+                "MFTMults",
+                "MultsGlobal",
+                "CentRun2V0Ms",
+                "CentRun2V0As",
+                "CentRun2SPDTrks",
+                "CentRun2SPDClss",
+                "CentRun2CL0s",
+                "CentRun2CL1s",
+                "CentFV0As",
+                "CentFT0Ms",
+                "CentFT0As",
+                "CentFT0Cs",
+                "CentFT0CVariant1s",
+                "CentFT0CVariant2s",
+                "CentFDDMs",
+                "CentNTPVs",
+                "CentNGlobals",
+                "CentMFTs",
+                "BCCentFT0Ms",
+                "BCCentFT0As",
+                "BCCentFT0Cs"
+            ],
+            "labels_cols": [
+                "enable"
+            ],
+            "values": [
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ],
+                [
+                    "-1"
+                ]
+            ]
+        },
+        "autoConfigureProcess": "false",
+        "doVertexZeq": "1",
+        "minPtGlobalTrack": "0.150000006",
+        "maxPtGlobalTrack": "1e+10",
+        "minNclsITSGlobalTrack": "5",
+        "minNclsITSibGlobalTrack": "1",
+        "ccdbPathVtxZ": "Centrality\/Calibration",
+        "ccdbPathCentrality": "Centrality\/Estimators",
+        "reconstructionPass": "",
+        "generatorName": "PYTHIA",
+        "embedINELgtZEROselection": "false",
+        "ccdburl": "http:\/\/alice-ccdb.cern.ch",
+        "processRun2": "false",
+        "processRun3": "true",
+        "processRun3WithGlobalCounters": "false",
+        "processMFT": "false",
+        "processMonteCarlo": "true",
+        "processMonteCarlo2Mults": "true",
+        "processCentralityRun2": "false",
+        "processCentralityRun3": "true"
+    },
+    "qa-efficiency": {
+        "numSameCollision": "false",
+        "noFakesHits": "false",
+        "skipEventsWithoutTPCTracks": "false",
+        "skipParticlesFromBackgroundEvents": "false",
+        "maxProdRadius": "9999",
+        "nsigmaTPCDe": "3",
+        "doPositivePDG": "true",
+        "doNegativePDG": "true",
+        "do-el": "false",
+        "do-mu": "false",
+        "do-pi": "true",
+        "do-ka": "true",
+        "do-pr": "true",
+        "do-de": "false",
+        "do-tr": "false",
+        "do-he": "false",
+        "do-al": "false",
+        "checkForMothers": "false",
+        "mothersPDGs": {
+            "values": [
+                "3312",
+                "-3312"
+            ]
+        },
+        "keepOnlyHfParticles": "false",
+        "eventGeneratorType": "0",
+        "trackSelection": "true",
+        "globalTrackSelection": "3",
+        "nMinNumberOfContributors": "2",
+        "vertex-z-min": "-10",
+        "vertex-z-max": "10",
+        "applyPvZCutGenColl": "true",
+        "applyPvZCutInProcessMcWoColl": "true",
+        "ptBins": {
+            "values": [
+                "1000",
+                "0",
+                "25"
+            ]
+        },
+        "log-pt": "0",
+        "etaBins": {
+            "values": [
+                "160",
+                "-0.8",
+                "0.8"
+            ]
+        },
+        "phiBins": {
+            "values": [
+                "200",
+                "0",
+                "6.283999919891357"
+            ]
+        },
+        "yBins": {
+            "values": [
+                "1000",
+                "-2",
+                "2"
+            ]
+        },
+        "occBins": {
+            "values": [
+                "100",
+                "0",
+                "14000"
+            ]
+        },
+        "centBins": {
+            "values": [
+                "110",
+                "0",
+                "110"
+            ]
+        },
+        "radiusBins": {
+            "values": [
+                "200",
+                "0",
+                "100"
+            ]
+        },
+        "make-eff": "true",
+        "doPtEta": "false",
+        "doPtRadius": "false",
+        "applyEvSel": "2",
+        "applyTimeFrameBorderCut": "true",
+        "tracksIU": "false",
+        "itsPattern": "0",
+        "requireITS": "true",
+        "requireTPC": "true",
+        "requireGoldenChi2": "false",
+        "minITScl": "0",
+        "minNCrossedRowsTPC": "70",
+        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
+        "maxChi2PerClusterTPC": "4",
+        "maxChi2PerClusterITS": "36",
+        "maxDcaXY": "1",
+        "maxDcaZ": "1",
+        "minTPCNClsFound": "0",
+        "doPVContributorCut": "false",
+        "minDcaZ": "-1",
+        "minDcaXY": "-1",
+        "doOccupancyStudy": "false",
+        "useFT0OccEstimator": "false",
+        "processMC": "true",
+        "processMCWithoutCollisions": "false",
+        "processData": "false",
+        "processDataWithPID": "false",
+        "processHmpid": "false"
+    },
+    "qa-efficiency_el_mu": {
+        "numSameCollision": "false",
+        "noFakesHits": "false",
+        "skipEventsWithoutTPCTracks": "false",
+        "skipParticlesFromBackgroundEvents": "false",
+        "maxProdRadius": "9999",
+        "nsigmaTPCDe": "3",
+        "doPositivePDG": "true",
+        "doNegativePDG": "true",
+        "do-el": "true",
+        "do-mu": "true",
+        "do-pi": "false",
+        "do-ka": "false",
+        "do-pr": "false",
+        "do-de": "false",
+        "do-tr": "false",
+        "do-he": "false",
+        "do-al": "false",
+        "checkForMothers": "false",
+        "mothersPDGs": {
+            "values": [
+                "3312",
+                "-3312"
+            ]
+        },
+        "keepOnlyHfParticles": "false",
+        "eventGeneratorType": "0",
+        "trackSelection": "true",
+        "globalTrackSelection": "3",
+        "nMinNumberOfContributors": "2",
+        "vertex-z-min": "-10",
+        "vertex-z-max": "10",
+        "applyPvZCutGenColl": "true",
+        "applyPvZCutInProcessMcWoColl": "true",
+        "ptBins": {
+            "values": [
+                "1000",
+                "0",
+                "25"
+            ]
+        },
+        "log-pt": "0",
+        "etaBins": {
+            "values": [
+                "160",
+                "-0.8",
+                "0.8"
+            ]
+        },
+        "phiBins": {
+            "values": [
+                "200",
+                "0",
+                "6.283999919891357"
+            ]
+        },
+        "yBins": {
+            "values": [
+                "1000",
+                "-2",
+                "2"
+            ]
+        },
+        "occBins": {
+            "values": [
+                "100",
+                "0",
+                "14000"
+            ]
+        },
+        "centBins": {
+            "values": [
+                "110",
+                "0",
+                "110"
+            ]
+        },
+        "radiusBins": {
+            "values": [
+                "200",
+                "0",
+                "100"
+            ]
+        },
+        "make-eff": "true",
+        "doPtEta": "false",
+        "doPtRadius": "false",
+        "applyEvSel": "2",
+        "applyTimeFrameBorderCut": "true",
+        "tracksIU": "false",
+        "itsPattern": "0",
+        "requireITS": "true",
+        "requireTPC": "true",
+        "requireGoldenChi2": "false",
+        "minITScl": "0",
+        "minNCrossedRowsTPC": "70",
+        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
+        "maxChi2PerClusterTPC": "4",
+        "maxChi2PerClusterITS": "36",
+        "maxDcaXY": "1",
+        "maxDcaZ": "1",
+        "minTPCNClsFound": "0",
+        "doPVContributorCut": "false",
+        "minDcaZ": "-1",
+        "minDcaXY": "-1",
+        "doOccupancyStudy": "false",
+        "useFT0OccEstimator": "false",
+        "processMC": "true",
+        "processMCWithoutCollisions": "false",
+        "processData": "false",
+        "processDataWithPID": "false",
+        "processHmpid": "false"
+    },
+    "qa-efficiency_beauty": {
+        "numSameCollision": "false",
+        "noFakesHits": "false",
+        "skipEventsWithoutTPCTracks": "false",
+        "skipParticlesFromBackgroundEvents": "false",
+        "maxProdRadius": "9999",
+        "nsigmaTPCDe": "3",
+        "doPositivePDG": "true",
+        "doNegativePDG": "true",
+        "do-el": "false",
+        "do-mu": "false",
+        "do-pi": "true",
+        "do-ka": "true",
+        "do-pr": "true",
+        "do-de": "false",
+        "do-tr": "false",
+        "do-he": "false",
+        "do-al": "false",
+        "checkForMothers": "false",
+        "mothersPDGs": {
+            "values": [
+                "3312",
+                "-3312"
+            ]
+        },
+        "keepOnlyHfParticles": "false",
+        "eventGeneratorType": "5",
+        "trackSelection": "true",
+        "globalTrackSelection": "3",
+        "nMinNumberOfContributors": "2",
+        "vertex-z-min": "-10",
+        "vertex-z-max": "10",
+        "applyPvZCutGenColl": "true",
+        "applyPvZCutInProcessMcWoColl": "true",
+        "ptBins": {
+            "values": [
+                "1000",
+                "0",
+                "25"
+            ]
+        },
+        "log-pt": "0",
+        "etaBins": {
+            "values": [
+                "160",
+                "-0.8",
+                "0.8"
+            ]
+        },
+        "phiBins": {
+            "values": [
+                "200",
+                "0",
+                "6.283999919891357"
+            ]
+        },
+        "yBins": {
+            "values": [
+                "1000",
+                "-2",
+                "2"
+            ]
+        },
+        "occBins": {
+            "values": [
+                "100",
+                "0",
+                "14000"
+            ]
+        },
+        "centBins": {
+            "values": [
+                "110",
+                "0",
+                "110"
+            ]
+        },
+        "radiusBins": {
+            "values": [
+                "200",
+                "0",
+                "100"
+            ]
+        },
+        "make-eff": "true",
+        "doPtEta": "false",
+        "doPtRadius": "false",
+        "applyEvSel": "2",
+        "applyTimeFrameBorderCut": "true",
+        "tracksIU": "false",
+        "itsPattern": "0",
+        "requireITS": "true",
+        "requireTPC": "true",
+        "requireGoldenChi2": "false",
+        "minITScl": "0",
+        "minNCrossedRowsTPC": "70",
+        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
+        "maxChi2PerClusterTPC": "4",
+        "maxChi2PerClusterITS": "36",
+        "maxDcaXY": "1",
+        "maxDcaZ": "1",
+        "minTPCNClsFound": "0",
+        "doPVContributorCut": "false",
+        "minDcaZ": "-1",
+        "minDcaXY": "-1",
+        "doOccupancyStudy": "false",
+        "useFT0OccEstimator": "false",
+        "processMC": "true",
+        "processMCWithoutCollisions": "false",
+        "processData": "false",
+        "processDataWithPID": "false",
+        "processHmpid": "false"
+    },
+    "qa-efficiency_el_mu_beauty": {
+        "numSameCollision": "false",
+        "noFakesHits": "false",
+        "skipEventsWithoutTPCTracks": "false",
+        "skipParticlesFromBackgroundEvents": "false",
+        "maxProdRadius": "9999",
+        "nsigmaTPCDe": "3",
+        "doPositivePDG": "true",
+        "doNegativePDG": "true",
+        "do-el": "true",
+        "do-mu": "true",
+        "do-pi": "false",
+        "do-ka": "false",
+        "do-pr": "false",
+        "do-de": "false",
+        "do-tr": "false",
+        "do-he": "false",
+        "do-al": "false",
+        "checkForMothers": "false",
+        "mothersPDGs": {
+            "values": [
+                "3312",
+                "-3312"
+            ]
+        },
+        "keepOnlyHfParticles": "false",
+        "eventGeneratorType": "5",
+        "trackSelection": "true",
+        "globalTrackSelection": "3",
+        "nMinNumberOfContributors": "2",
+        "vertex-z-min": "-10",
+        "vertex-z-max": "10",
+        "applyPvZCutGenColl": "true",
+        "applyPvZCutInProcessMcWoColl": "true",
+        "ptBins": {
+            "values": [
+                "1000",
+                "0",
+                "25"
+            ]
+        },
+        "log-pt": "0",
+        "etaBins": {
+            "values": [
+                "160",
+                "-0.8",
+                "0.8"
+            ]
+        },
+        "phiBins": {
+            "values": [
+                "200",
+                "0",
+                "6.283999919891357"
+            ]
+        },
+        "yBins": {
+            "values": [
+                "1000",
+                "-2",
+                "2"
+            ]
+        },
+        "occBins": {
+            "values": [
+                "100",
+                "0",
+                "14000"
+            ]
+        },
+        "centBins": {
+            "values": [
+                "110",
+                "0",
+                "110"
+            ]
+        },
+        "radiusBins": {
+            "values": [
+                "200",
+                "0",
+                "100"
+            ]
+        },
+        "make-eff": "true",
+        "doPtEta": "false",
+        "doPtRadius": "false",
+        "applyEvSel": "2",
+        "applyTimeFrameBorderCut": "true",
+        "tracksIU": "false",
+        "itsPattern": "0",
+        "requireITS": "true",
+        "requireTPC": "true",
+        "requireGoldenChi2": "false",
+        "minITScl": "0",
+        "minNCrossedRowsTPC": "70",
+        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
+        "maxChi2PerClusterTPC": "4",
+        "maxChi2PerClusterITS": "36",
+        "maxDcaXY": "1",
+        "maxDcaZ": "1",
+        "minTPCNClsFound": "0",
+        "doPVContributorCut": "false",
+        "minDcaZ": "-1",
+        "minDcaXY": "-1",
+        "doOccupancyStudy": "false",
+        "useFT0OccEstimator": "false",
+        "processMC": "true",
+        "processMCWithoutCollisions": "false",
+        "processData": "false",
+        "processDataWithPID": "false",
+        "processHmpid": "false"
+    },
+    "qa-efficiency_charm": {
+        "numSameCollision": "false",
+        "noFakesHits": "false",
+        "skipEventsWithoutTPCTracks": "false",
+        "skipParticlesFromBackgroundEvents": "false",
+        "maxProdRadius": "9999",
+        "nsigmaTPCDe": "3",
+        "doPositivePDG": "true",
+        "doNegativePDG": "true",
+        "do-el": "false",
+        "do-mu": "false",
+        "do-pi": "true",
+        "do-ka": "true",
+        "do-pr": "true",
+        "do-de": "false",
+        "do-tr": "false",
+        "do-he": "false",
+        "do-al": "false",
+        "checkForMothers": "false",
+        "mothersPDGs": {
+            "values": [
+                "3312",
+                "-3312"
+            ]
+        },
+        "keepOnlyHfParticles": "false",
+        "eventGeneratorType": "4",
+        "trackSelection": "true",
+        "globalTrackSelection": "3",
+        "nMinNumberOfContributors": "2",
+        "vertex-z-min": "-10",
+        "vertex-z-max": "10",
+        "applyPvZCutGenColl": "true",
+        "applyPvZCutInProcessMcWoColl": "true",
+        "ptBins": {
+            "values": [
+                "1000",
+                "0",
+                "25"
+            ]
+        },
+        "log-pt": "0",
+        "etaBins": {
+            "values": [
+                "160",
+                "-0.8",
+                "0.8"
+            ]
+        },
+        "phiBins": {
+            "values": [
+                "200",
+                "0",
+                "6.283999919891357"
+            ]
+        },
+        "yBins": {
+            "values": [
+                "1000",
+                "-2",
+                "2"
+            ]
+        },
+        "occBins": {
+            "values": [
+                "100",
+                "0",
+                "14000"
+            ]
+        },
+        "centBins": {
+            "values": [
+                "110",
+                "0",
+                "110"
+            ]
+        },
+        "radiusBins": {
+            "values": [
+                "200",
+                "0",
+                "100"
+            ]
+        },
+        "make-eff": "true",
+        "doPtEta": "false",
+        "doPtRadius": "false",
+        "applyEvSel": "2",
+        "applyTimeFrameBorderCut": "true",
+        "tracksIU": "false",
+        "itsPattern": "0",
+        "requireITS": "true",
+        "requireTPC": "true",
+        "requireGoldenChi2": "false",
+        "minITScl": "0",
+        "minNCrossedRowsTPC": "70",
+        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
+        "maxChi2PerClusterTPC": "4",
+        "maxChi2PerClusterITS": "36",
+        "maxDcaXY": "1",
+        "maxDcaZ": "1",
+        "minTPCNClsFound": "0",
+        "doPVContributorCut": "false",
+        "minDcaZ": "-1",
+        "minDcaXY": "-1",
+        "doOccupancyStudy": "false",
+        "useFT0OccEstimator": "false",
+        "processMC": "true",
+        "processMCWithoutCollisions": "false",
+        "processData": "false",
+        "processDataWithPID": "false",
+        "processHmpid": "false"
+    },
+    "qa-efficiency_el_mu_charm": {
+        "numSameCollision": "false",
+        "noFakesHits": "false",
+        "skipEventsWithoutTPCTracks": "false",
+        "skipParticlesFromBackgroundEvents": "false",
+        "maxProdRadius": "9999",
+        "nsigmaTPCDe": "3",
+        "doPositivePDG": "true",
+        "doNegativePDG": "true",
+        "do-el": "true",
+        "do-mu": "true",
+        "do-pi": "false",
+        "do-ka": "false",
+        "do-pr": "false",
+        "do-de": "false",
+        "do-tr": "false",
+        "do-he": "false",
+        "do-al": "false",
+        "checkForMothers": "false",
+        "mothersPDGs": {
+            "values": [
+                "3312",
+                "-3312"
+            ]
+        },
+        "keepOnlyHfParticles": "false",
+        "eventGeneratorType": "4",
+        "trackSelection": "true",
+        "globalTrackSelection": "3",
+        "nMinNumberOfContributors": "2",
+        "vertex-z-min": "-10",
+        "vertex-z-max": "10",
+        "applyPvZCutGenColl": "true",
+        "applyPvZCutInProcessMcWoColl": "true",
+        "ptBins": {
+            "values": [
+                "1000",
+                "0",
+                "25"
+            ]
+        },
+        "log-pt": "0",
+        "etaBins": {
+            "values": [
+                "160",
+                "-0.8",
+                "0.8"
+            ]
+        },
+        "phiBins": {
+            "values": [
+                "200",
+                "0",
+                "6.283999919891357"
+            ]
+        },
+        "yBins": {
+            "values": [
+                "1000",
+                "-2",
+                "2"
+            ]
+        },
+        "occBins": {
+            "values": [
+                "100",
+                "0",
+                "14000"
+            ]
+        },
+        "centBins": {
+            "values": [
+                "110",
+                "0",
+                "110"
+            ]
+        },
+        "radiusBins": {
+            "values": [
+                "200",
+                "0",
+                "100"
+            ]
+        },
+        "make-eff": "true",
+        "doPtEta": "false",
+        "doPtRadius": "false",
+        "applyEvSel": "2",
+        "applyTimeFrameBorderCut": "true",
+        "tracksIU": "false",
+        "itsPattern": "0",
+        "requireITS": "true",
+        "requireTPC": "true",
+        "requireGoldenChi2": "false",
+        "minITScl": "0",
+        "minNCrossedRowsTPC": "70",
+        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
+        "maxChi2PerClusterTPC": "4",
+        "maxChi2PerClusterITS": "36",
+        "maxDcaXY": "1",
+        "maxDcaZ": "1",
+        "minTPCNClsFound": "0",
+        "doPVContributorCut": "false",
+        "minDcaZ": "-1",
+        "minDcaXY": "-1",
+        "doOccupancyStudy": "false",
+        "useFT0OccEstimator": "false",
+        "processMC": "true",
+        "processMCWithoutCollisions": "false",
+        "processData": "false",
+        "processDataWithPID": "false",
+        "processHmpid": "false"
+    },
+    "internal-dpl-aod-writer": "",
+    "internal-dpl-aod-global-analysis-file-sink": "",
+    "internal-dpl-injected-dummy-sink": ""
+}

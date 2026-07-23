@@ -1,0 +1,84 @@
+# AQUA configuration - A QUality Assurance for ALICE MC productions.
+#
+# Relative paths are resolved against 'base_dir' (default: the current
+# working directory).  Run with:
+#     ./AQUA/run_aqua.py AQUA/configs/example.yml
+
+label: LHC26f11_v9              # free-form name of this QA campaign
+base_dir: /home/fchinu/Run3/hf_mc
+output_directory: aqua_output/LHC26f11/v9/0   # manifest + per-stage outputs
+
+# Run selection, applied by every stage.
+runs:
+  list: null                    # null = all runs; otherwise e.g. [544013, 544032]
+  max: 1                        # keep at most N runs (null = no limit)
+
+# Settings shared by every stage based on an O2Physics workflow.  Those stages
+# are not run one by one: their workflows are piped into a single DPL topology,
+# executed once per input, filling one AnalysisResults.root.
+o2:
+  configuration: configs/configuration.json   # json:// given to every workflow
+  granularity: [dataset, run]   # one or more levels:
+                                #   dataset -> the whole campaign, obtained by
+                                #              running run by run and merging:
+                                #              one topology fed with several
+                                #              runs loses reconstructed tracks
+                                #   run     -> one topology per run
+                                #   job     -> one topology per job
+  n_workers: 1                  # topologies run in parallel
+  shm_segment_size: 30000000000
+  # options: [--pipeline, "qa-efficiency:10"]   # arguments of the whole topology
+  timeout: null                 # per-topology timeout [s], null = no limit
+  fail_on_error: false          # abort the pipeline if a topology fails
+  # output: <output_directory>/o2 by default
+
+# Stages are executed in the order they appear here.
+# Add 'pipeline: [download, ...]' at top level to force a different order.
+stages:
+
+  download:
+    enabled: true
+    input: /alice/sim/2026/LHC26f11/0   # production directory on the Grid
+    merged: false               # true  -> take <run>/AOD/*/AO2D.root (merged output)
+                                # false -> take <run>/<job>/AO2D.root (per-job output)
+    file_name: AO2D.root
+    job_by_job: true            # true  -> <output>/<run>/<job>/AO2D.root
+                                # false -> <output>/<run>/AO2D_<job>.root
+    files_per_run: 60           # null = all files of the run
+    skip_files: 0               # ignore the first N files of each run
+    discovery_workers: 8        # parallel alien_find calls; metadata only, so this
+                                # can stay high whatever n_workers is set to
+    n_workers: 8                # parallel alien_cp calls; past the point where the
+                                # link saturates, more workers only make each
+                                # transfer slower, not the batch faster
+    timeout: 1800               # per-file wall-clock deadline [s]: alien_cp kills
+                                # the transfer when it expires, even if healthy.
+                                # Do not add -ratethreshold to catch slow ones --
+                                # this client treats it as a rate *limit*.
+    retries: 2                  # extra attempts per file
+    overwrite: false            # re-download files already on disk
+    fail_on_error: false        # abort the pipeline if a file cannot be downloaded
+    # output: <output_directory>/download by default; uncomment to override
+    # output: inputs/LHC26f11/v9/0
+
+  # Tracking efficiency from o2-analysis-qa-efficiency, drawn run by run.
+  # Everything below is optional: the workflow, its helper tasks and the
+  # defaults of the figure come with the stage.
+  single_track_efficiency:
+    enabled: true
+    plot: true                  # false -> run the workflow but draw nothing
+    reference: null             # denominator of the ratio panel: a run number,
+                                # 'all' for the full sample, null = the first
+                                # series drawn (the full sample when available)
+    pt_range: [0.1, 11.0]       # x range of both panels [GeV/c]
+    ratio_range: [0.8, 1.7]     # y range of the ratio panel
+    formats: [png, pdf]
+    # species: ["#pi^{+}", "#pi^{-}", "K^{+}", "K^{-}", "p", "#bar{p}"]
+    # directory: qa-efficiency/EfficiencyMC
+    # histogram: ITS-TPC_vsPt_Prm_Trk
+    # suffixes: ["", "_withBkgEvents"]  # run the task once per event selection
+    # workflow: o2-analysis-qa-efficiency
+    # dependencies: [o2-analysis-trackselection, ...]   # replaces the defaults
+    # options: ["--some-workflow-option", "1"]
+    # configuration: configs/other.json    # overrides o2.configuration
+    # output: <output_directory>/single_track_efficiency by default
