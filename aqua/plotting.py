@@ -177,13 +177,13 @@ def _quadrature(*errors: float) -> float:
     return sum(error * error for error in errors) ** 0.5
 
 
-def style_graph(graph: Any, colour: int, marker: int) -> None:
+def style_graph(graph: Any, colour: int, marker: int, marker_size: float = 1.0, line_width: int = 1) -> None:
     """Give a graph the AQUA marker style."""
     graph.SetMarkerStyle(marker)
     graph.SetMarkerColor(colour)
     graph.SetLineColor(colour)
-    graph.SetMarkerSize(1.0)
-    graph.SetLineWidth(1)
+    graph.SetMarkerSize(marker_size)
+    graph.SetLineWidth(line_width)
 
 
 def save(canvas: Any, path: Path, formats: list[str]) -> list[Path]:

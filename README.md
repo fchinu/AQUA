@@ -29,10 +29,16 @@ Useful flags:
 ./AQUA/run_aqua.py config.yml --only download    # run a subset of the stages
 ./AQUA/run_aqua.py config.yml --skip download    # reuse what is already on disk
 ./AQUA/run_aqua.py config.yml --runs 544013 544032   # override the run selection
+./AQUA/run_aqua.py config.yml --reuse            # redraw only: keep the results already on disk
 ./AQUA/run_aqua.py config.yml -v                 # debug output (shows every alien command)
 ```
 
 Re-running is safe: files already present are skipped unless `overwrite: true`.
+
+`--reuse` is what to use after a campaign has run once and only the figures need
+changing: every topology whose `AnalysisResults.root` is already there is skipped,
+merged file included, and the stages go straight to drawing. Add `--skip download`
+to leave the Grid alone as well.
 
 ## Configuration
 

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+import traceback
 
 from . import stages  # noqa: F401  pylint: disable=unused-import  (registers the stages)
 from .config import Config, ConfigError
@@ -29,6 +30,11 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--dry-run", action="store_true",
         help="Resolve the configuration and list what would be done, without touching the Grid data.",
+    )
+    parser.add_argument(
+        "--reuse", action="store_true",
+        help="Reuse the AnalysisResults.root files already on disk instead of re-running the "
+             "O2 topologies: redraws the figures of a campaign that has already run.",
     )
     parser.add_argument("-v", "--verbose", action="store_true", help="Print debug messages.")
     return parser
@@ -59,6 +65,7 @@ def main(argv: list[str] | None = None) -> int:
             run_list=args.runs if args.runs is not None else runs.get("list", None),
             max_runs=runs.int_or_none("max", None),
             dry_run=args.dry_run,
+            reuse=args.reuse,
         )
 
         Pipeline.from_config(config, ctx, only=args.only, skip=args.skip).run()
@@ -70,6 +77,9 @@ def main(argv: list[str] | None = None) -> int:
         print("Interrupted.", file=sys.stderr)
         return 130
     except Exception as exc:  # pylint: disable=broad-except
+        # A configuration mistake is the user's, anything else is a bug: show
+        # where it happened rather than a message with no context.
+        traceback.print_exc()
         print(f"AQUA failed: {exc}", file=sys.stderr)
         return 1
 

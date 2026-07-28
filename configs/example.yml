@@ -82,3 +82,26 @@ stages:
     # options: ["--some-workflow-option", "1"]
     # configuration: configs/other.json    # overrides o2.configuration
     # output: <output_directory>/single_track_efficiency by default
+
+  # HF MC validation from o2-analysis-hf-task-mc-validation.
+  # Everything below is optional: the workflow, its helper tasks and the
+  # defaults of the figure come with the stage.
+  hf_mc_validation:
+    enabled: true
+    plot: true                  # false -> run the workflow but draw nothing
+    suffixes: ["_charm", "_beauty", "_minimum_bias"]
+    # reference: null             # denominator of the ratio panel: a run number,
+    #                             # 'all' for the full sample, null = the first
+    #                             # series drawn (the full sample when available)
+    # pt_range: [0.1, 11.0]       # x range of both panels [GeV/c]
+    # ratio_range: [0.8, 1.7]     # y range of the ratio panel
+    # formats: [png, pdf]
+    # species: ["#pi^{+}", "#pi^{-}", "K^{+}", "K^{-}", "p", "#bar{p}"]
+    # directory: qa-efficiency/EfficiencyMC
+    # histogram: ITS-TPC_vsPt_Prm_Trk
+    # suffixes: ["", "_withBkgEvents"]  # run the task once per event selection
+    # workflow: o2-analysis-qa-efficiency
+    # dependencies: [o2-analysis-trackselection, ...]   # replaces the defaults
+    # options: ["--some-workflow-option", "1"]
+    # configuration: configs/other.json    # overrides o2.configuration
+    # output: <output_directory>/single_track_efficiency by default

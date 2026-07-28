@@ -44,6 +44,8 @@ class Context:
     run_list: list[int] | None
     max_runs: int | None
     dry_run: bool = False
+    #: Take the results a previous run left on disk instead of producing them again.
+    reuse: bool = False
 
     @property
     def manifest_path(self) -> Path:

@@ -193,7 +193,8 @@ class O2Batch:
                 )
             return O2Results()
 
-        o2.check_environment(workflows)
+        if any(self._reusable(task) is None for task in tasks):
+            o2.check_environment(workflows)  # nothing to run, nothing to check
         return self._merge_dataset(self._run_tasks(tasks, workflows))
 
     def _plan(self, dataset: Dataset) -> list[_Task]:
@@ -240,31 +241,59 @@ class O2Batch:
         results = O2Results()
         failures: list[tuple[_Task, Exception]] = []
 
-        self.log.info("Running %d topology/topologies with %d worker(s)...", len(tasks), n_workers)
+        pending = []
+        for task in tasks:
+            existing = self._reusable(task)
+            if existing is None:
+                pending.append(task)
+            else:
+                self.log.info("Reusing %s for %s", existing, task.label)
+                self._collect(results, task, existing)
+
+        if not pending:
+            return results
+
+        self.log.info("Running %d topology/topologies with %d worker(s)...", len(pending), n_workers)
 
         with ThreadPoolExecutor(max_workers=n_workers) as executor:
-            futures = {executor.submit(self._run_task, task, workflows): task for task in tasks}
+            futures = {executor.submit(self._run_task, task, workflows): task for task in pending}
             for done, future in enumerate(as_completed(futures), start=1):
                 task = futures[future]
                 try:
                     produced = future.result()
                 except Exception as exc:  # pylint: disable=broad-except
                     failures.append((task, exc))
-                    self.log.error("[%d/%d] FAILED %s: %s", done, len(tasks), task.label, exc)
+                    self.log.error("[%d/%d] FAILED %s: %s", done, len(pending), task.label, exc)
                     continue
 
-                self.log.info("[%d/%d] %s -> %s", done, len(tasks), task.label, produced)
-                if task.level == "run":
-                    results.runs[task.run] = produced
-                else:
-                    results.jobs.setdefault(task.run, {})[task.job] = produced
+                self.log.info("[%d/%d] %s -> %s", done, len(pending), task.label, produced)
+                self._collect(results, task, produced)
 
         if failures:
-            self.log.warning("%d/%d topology/topologies failed.", len(failures), len(tasks))
+            self.log.warning("%d/%d topology/topologies failed.", len(failures), len(pending))
             if bool(self.config.get("fail_on_error", False)):
                 raise o2.O2Error(f"{len(failures)} O2 topology/topologies failed")
 
         return results
+
+    def _reusable(self, task: _Task) -> Path | None:
+        """The results of a previous run of this task, when reusing them.
+
+        What makes ``--reuse`` worth it: the topologies are what a campaign
+        spends its time on, so redrawing a figure must not re-run them.
+        """
+        if not self.ctx.reuse:
+            return None
+        existing = task.directory / o2.RESULTS_NAME
+        return existing if existing.is_file() else None
+
+    @staticmethod
+    def _collect(results: O2Results, task: _Task, produced: Path) -> None:
+        """File the results of one topology under the level it was run at."""
+        if task.level == "run":
+            results.runs[task.run] = produced
+        else:
+            results.jobs.setdefault(task.run, {})[task.job] = produced
 
     def _merge_dataset(self, results: O2Results) -> O2Results:
         """Build the campaign-wide results out of the per-run ones."""
@@ -276,10 +305,14 @@ class O2Batch:
             self.log.warning("No per-run result to merge, the dataset level stays empty.")
         else:
             target = self.output_dir / DATASET_DIR / o2.RESULTS_NAME
-            self.log.info("Merging %d run(s) into %s", len(results.runs), target)
-            results.dataset = o2.merge_results(
-                [results.runs[run] for run in sorted(results.runs)], target
-            )
+            if self.ctx.reuse and target.is_file():
+                self.log.info("Reusing %s", target)
+                results.dataset = target
+            else:
+                self.log.info("Merging %d run(s) into %s", len(results.runs), target)
+                results.dataset = o2.merge_results(
+                    [results.runs[run] for run in sorted(results.runs)], target
+                )
 
         if "run" not in levels:
             # The per-run files were a means to the campaign-wide one: only the
