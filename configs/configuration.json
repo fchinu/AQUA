@@ -1,1345 +1,1677 @@
 {
-    "internal-dpl-clock": "",
-    "internal-dpl-aod-spawner": "",
-    "internal-dpl-aod-index-builder": "",
-    "tracks-extra-v002-converter": {
-        "processV000ToV002": "false",
-        "processV001ToV002": "true"
+  "hf-task-mc-validation-gen_charm": {
+    "processCentFT0C": "0",
+    "eventGeneratorType": "4",
+    "processNoCentSel": "1",
+    "processCentFT0M": "0",
+    "rejectParticlesFromBkgEvent": "0",
+    "storeOccupancy": "0"
+  },
+  "hf-task-mc-validation-rec_charm": {
+    "hfEvSel.centralityMin": "0",
+    "hfEvSel.bcMarginForSoftwareTrigger": "100",
+    "hfEvSel.rctLabel": "CBT_hadronPID",
+    "hfEvSel.rctTreatLimitedAcceptanceAsBad": "0",
+    "processCollWithCentFTOM": "0",
+    "hfEvSel.ccdbPathSoftwareTrigger": "EventFiltering/Zorro/",
+    "hfEvSel.th2ConfigAxisInteractionRate": {
+      "values": [
+        500,
+        0,
+        50000
+      ]
     },
-    "tracks-extra-spawner": "",
-    "eventselection-run3": {
-        "timestamp": {
-            "verbose": "false",
-            "fatalOnInvalidTimestamp": "false",
-            "rct-path": "RCT\/Info\/RunInformation",
-            "orbit-reset-path": "CTP\/Calib\/OrbitReset",
-            "isRun2MC": "-1"
-        },
-        "bcselOpts": {
-            "amIneeded": "-1",
-            "triggerBcShift": "0",
-            "ITSROFrameStartBorderMargin": "-1",
-            "ITSROFrameEndBorderMargin": "-1",
-            "TimeFrameStartBorderMargin": "-1",
-            "TimeFrameEndBorderMargin": "-1",
-            "checkRunDurationLimits": "false",
-            "maxInactiveChipsPerLayer": {
-                "values": [
-                    "8",
-                    "8",
-                    "8",
-                    "111",
-                    "111",
-                    "195",
-                    "195"
-                ]
-            },
-            "NumberOfOrbitsPerTF": "-1"
-        },
-        "evselOpts": {
-            "amIneeded": "-1",
-            "muonSelection": "0",
-            "maxDiffZvtxFT0vsPV": "3",
-            "isMC": "-1",
-            "confSigmaBCforHighPtTracks": "4",
-            "TimeIntervalForOccupancyCalculationMin": "-40",
-            "TimeIntervalForOccupancyCalculationMax": "100",
-            "TimeRangeVetoOnCollStrict": "10",
-            "TimeRangeVetoOnCollNarrow": "0.25",
-            "FT0CamplPerCollCutVetoOnCollInTimeRange": "8000",
-            "FT0CamplPerCollCutVetoOnCollInROF": "5000",
-            "EpsilonVzDiffVetoInROF": "0.300000012",
-            "UseWeightsForOccupancyEstimator": "true",
-            "NumberOfOrbitsPerTF": "-1",
-            "VzDiffNsigma": "3",
-            "VzDiffMargin": "0.200000003"
-        },
-        "lumiOpts": {
-            "amIneeded": "-1"
-        },
-        "ccdburl": "http:\/\/alice-ccdb.cern.ch"
+    "hfEvSel.nPvContributorsMin": "0",
+    "processCollWithCentFTOC": "0",
+    "hfEvSel.zPvPosMin": "-10",
+    "hfEvSel.th2ConfigAxisCent": {
+      "values": [
+        100,
+        0,
+        100
+      ]
     },
-    "propagation-service": {
-        "ccdburl": "http:\/\/alice-ccdb.cern.ch",
-        "ccdb": {
-            "ccdb-url": "http:\/\/alice-ccdb.cern.ch",
-            "lutPath": "GLO\/Param\/MatLUTInner",
-            "grpmagPath": "GLO\/Config\/GRPMagField",
-            "grpPath": "GLO\/GRP\/GRP",
-            "mVtxPath": "GLO\/Calib\/MeanVertex"
-        },
-        "enabledTables": {
-            "labels_rows": [
-                "V0Indices",
-                "V0CoresBase",
-                "V0Covs",
-                "CascIndices",
-                "KFCascIndices",
-                "TraCascIndices",
-                "StoredCascCores",
-                "StoredKFCascCores",
-                "StoredTraCascCores",
-                "CascCovs",
-                "KFCascCovs",
-                "TraCascCovs",
-                "V0TrackXs",
-                "CascTrackXs",
-                "CascBBs",
-                "V0DauCovs",
-                "V0DauCovIUs",
-                "V0TraPosAtDCAs",
-                "V0TraPosAtIUs",
-                "V0Ivanovs",
-                "McV0Labels",
-                "V0MCCores",
-                "V0CoreMCLabels",
-                "V0MCCollRefs",
-                "McCascLabels",
-                "McKFCascLabels",
-                "McTraCascLabels",
-                "McCascBBTags",
-                "CascMCCores",
-                "CascCoreMCLabels",
-                "CascMCCollRefs",
-                "CascToTraRefs",
-                "CascToKFRefs",
-                "TraToCascRefs",
-                "KFToCascRefs",
-                "V0FoundTags",
-                "CascFoundTags"
-            ],
-            "labels_cols": [
-                "enable"
-            ],
-            "values": [
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ]
-            ]
-        },
-        "deduplicationAlgorithm": "1",
-        "useV0BufferForCascades": "false",
-        "mc_findableMode": "0",
-        "refitWithMaterialCorrection": "false",
-        "v0BuilderOpts": {
-            "generatePhotonCandidates": "false",
-            "moveTPCOnlyTracks": "true",
-            "minCrossedRows": "50",
-            "dcanegtopv": "0.0500000007",
-            "dcapostopv": "0.0500000007",
-            "v0cospa": "0.94999999999999996",
-            "dcav0dau": "1",
-            "v0radius": "0.899999976",
-            "maxDaughterEta": "5",
-            "mc_populateV0MCCoresSymmetric": "true",
-            "mc_populateV0MCCoresAsymmetric": "false",
-            "mc_treatPiToMuDecays": "true",
-            "mc_rapidityWindow": "0.5",
-            "mc_keepOnlyPhysicalPrimary": "false",
-            "mc_addGeneratedK0Short": "true",
-            "mc_addGeneratedLambda": "true",
-            "mc_addGeneratedAntiLambda": "true",
-            "mc_addGeneratedGamma": "false",
-            "mc_addGeneratedGammaMakeCollinear": "true",
-            "mc_findableDetachedV0": "false"
-        },
-        "cascadeBuilderOpts": {
-            "useCascadeMomentumAtPrimVtx": "false",
-            "minCrossedRows": "50",
-            "dcabachtopv": "0.0500000007",
-            "cascradius": "0.899999976",
-            "casccospa": "0.949999988",
-            "dcacascdau": "1",
-            "lambdaMassWindow": "0.00999999978",
-            "maxDaughterEta": "5",
-            "kfTuneForOmega": "false",
-            "kfConstructMethod": "2",
-            "kfUseV0MassConstraint": "true",
-            "kfUseCascadeMassConstraint": "false",
-            "kfDoDCAFitterPreMinimV0": "true",
-            "kfDoDCAFitterPreMinimCasc": "true",
-            "mc_populateCascMCCoresSymmetric": "true",
-            "mc_populateCascMCCoresAsymmetric": "false",
-            "mc_addGeneratedXiMinus": "true",
-            "mc_addGeneratedXiPlus": "true",
-            "mc_addGeneratedOmegaMinus": "true",
-            "mc_addGeneratedOmegaPlus": "true",
-            "mc_treatPiToMuDecays": "true",
-            "mc_rapidityWindow": "0.5",
-            "mc_keepOnlyPhysicalPrimary": "false",
-            "mc_findableDetachedCascade": "false"
-        },
-        "preSelectOpts": {
-            "preselectOnlyDesiredV0s": "false",
-            "preselectOnlyDesiredCascades": "false",
-            "lifetimeCut": {
-                "labels_rows": "",
-                "labels_cols": [
-                    "lifetimeCutK0S",
-                    "lifetimeCutLambda",
-                    "lifetimeCutXi",
-                    "lifetimeCutOmega"
-                ],
-                "values": [
-                    [
-                        "20",
-                        "60",
-                        "40",
-                        "20"
-                    ]
-                ]
-            },
-            "massCutPhoton": "0.300000012",
-            "massCutK0": {
-                "labels_rows": "",
-                "labels_cols": [
-                    "constant",
-                    "linear",
-                    "expoConstant",
-                    "expoRelax"
-                ],
-                "values": [
-                    [
-                        "0.00281882007",
-                        "0.00114057004",
-                        "0.00172138005",
-                        "0.500262022"
-                    ]
-                ]
-            },
-            "massCutLambda": {
-                "labels_rows": "",
-                "labels_cols": [
-                    "constant",
-                    "linear",
-                    "expoConstant",
-                    "expoRelax"
-                ],
-                "values": [
-                    [
-                        "0.00117517996",
-                        "0.000124098995",
-                        "0.00547936978",
-                        "0.308008999"
-                    ]
-                ]
-            },
-            "massCutXi": {
-                "labels_rows": "",
-                "labels_cols": [
-                    "constant",
-                    "linear",
-                    "expoConstant",
-                    "expoRelax"
-                ],
-                "values": [
-                    [
-                        "0.00143209996",
-                        "0.000203560994",
-                        "0.00243186997",
-                        "0.799668014"
-                    ]
-                ]
-            },
-            "massCutOm": {
-                "labels_rows": "",
-                "labels_cols": [
-                    "constant",
-                    "linear",
-                    "expoConstant",
-                    "expoRelax"
-                ],
-                "values": [
-                    [
-                        "0.00143209996",
-                        "0.000203560994",
-                        "0.00243186997",
-                        "0.799668014"
-                    ]
-                ]
-            },
-            "massWindownumberOfSigmas": "20",
-            "massWindowSafetyMargin": "0.00100000005",
-            "maxTPCpidNsigma": "5"
-        },
-        "trackTuner": {
-            "debugInfo": "false",
-            "updateTrackDCAs": "false",
-            "updateTrackCovMat": "false",
-            "updateCurvature": "false",
-            "updateCurvatureIU": "false",
-            "updatePulls": "false",
-            "isInputFileFromCCDB": "false",
-            "pathInputFile": "",
-            "nameInputFile": "",
-            "pathFileQoverPt": "",
-            "nameFileQoverPt": "",
-            "usePvRefitCorrections": "false",
-            "qOverPtMC": "-1",
-            "qOverPtData": "-1",
-            "nPhiBins": "0",
-            "autoDetectDcaCalib": "false"
-        },
-        "trackPropagation": {
-            "minPropagationDistance": "5",
-            "useTrackTuner": "false",
-            "useTrkPid": "false",
-            "fillTrackTunerTable": "false",
-            "trackTunerConfigSource": "1",
-            "trackTunerParams": "debugInfo=0|updateTrackDCAs=1|updateTrackCovMat=1|updateCurvature=0|updateCurvatureIU=0|updatePulls=0|isInputFileFromCCDB=1|pathInputFile=Users\/m\/mfaggin\/test\/inputsTrackTuner\/PbPb2022|nameInputFile=trackTuner_DataLHC22sPass5_McLHC22l1b2_run529397.root|pathFileQoverPt=Users\/h\/hsharma\/qOverPtGraphs|nameFileQoverPt=D0sigma_Data_removal_itstps_MC_LHC22b1b.root|usePvRefitCorrections=0|qOverPtMC=-1.|qOverPtData=-1.",
-            "axisPtQA": {
-                "values": [
-                    "0",
-                    "0",
-                    "0.10000000149011612",
-                    "0.20000000298023224",
-                    "0.30000001192092896",
-                    "0.4000000059604645",
-                    "0.5",
-                    "0.6000000238418579",
-                    "0.699999988079071",
-                    "0.800000011920929",
-                    "0.8999999761581421",
-                    "1",
-                    "1.100000023841858",
-                    "1.2000000476837158",
-                    "1.2999999523162842",
-                    "1.399999976158142",
-                    "1.5",
-                    "1.600000023841858",
-                    "1.7000000476837158",
-                    "1.7999999523162842",
-                    "1.899999976158142",
-                    "2",
-                    "2.200000047683716",
-                    "2.4000000953674316",
-                    "2.5999999046325684",
-                    "2.799999952316284",
-                    "3",
-                    "3.200000047683716",
-                    "3.4000000953674316",
-                    "3.5999999046325684",
-                    "3.799999952316284",
-                    "4",
-                    "4.400000095367432",
-                    "4.800000190734863",
-                    "5.199999809265137",
-                    "5.599999904632568",
-                    "6",
-                    "6.5",
-                    "7",
-                    "7.5",
-                    "8",
-                    "9",
-                    "10",
-                    "11",
-                    "12",
-                    "13",
-                    "14",
-                    "15",
-                    "17",
-                    "19",
-                    "21",
-                    "23",
-                    "25",
-                    "30",
-                    "35",
-                    "40",
-                    "50"
-                ]
-            }
-        },
-        "processRealData": "true",
-        "processMonteCarlo": "false",
-        "processRealDataWithPID": "false",
-        "processMonteCarloWithPID": "false"
+    "hfEvSel.useItsRofBorderCut": "0",
+    "hfEvSel.rctCheckZDC": "0",
+    "hfEvSel.upcZdcTimeMin": "-2",
+    "hfEvSel.useTimeFrameBorderCut": "1",
+    "hfEvSel.requireGoodRct": "0",
+    "hfEvSel.useTvxTrigger": "1",
+    "hfEvSel.useNoCollInTimeRangeStandard": "0",
+    "hfEvSel.zPvPosMax": "10",
+    "hfEvSel.useOccupancyCut": "0",
+    "eventGeneratorType": "4",
+    "hfEvSel.chi2PvMax": "-1",
+    "hfEvSel.useIsGoodZvtxFT0vsPV": "0",
+    "hfEvSel.occupancyMax": "1000000",
+    "hfEvSel.useSel8Trigger": "1",
+    "hfEvSel.occEstimator": "1",
+    "hfEvSel.useNoCollInRofStandard": "0",
+    "hfEvSel.irSource": "",
+    "hfEvSel.upcZdcTimeMax": "2",
+    "processCollAssocWithCentFTOM": "0",
+    "hfEvSel.useNoSameBunchPileup": "0",
+    "processCollAssocWithCentFTOC": "0",
+    "processColl": "1",
+    "hfEvSel.triggerClass": "-1",
+    "hfEvSel.th2ConfigAxisOccupancy": {
+      "values": [
+        100,
+        0,
+        100000
+      ]
     },
-    "track-selection": {
-        "isRun3": "true",
-        "produceTable": "-1",
-        "produceFBextendedTable": "-1",
-        "compatibilityIU": "false",
-        "itsMatching": "1",
-        "dcaSetup": "0",
-        "ptMin": "0.100000001",
-        "ptMax": "1e+10",
-        "etaMin": "-0.8",
-        "etaMax": "0.8"
+    "hfEvSel.softwareTrigger": "",
+    "processCollAssoc": "1",
+    "hfEvSel.occupancyMin": "0",
+    "processEffNoCent": "0",
+    "hfEvSel.useNoCollInTimeRangeNarrow": "0",
+    "processEffCentFT0C": "0",
+    "hfEvSel.centralityMax": "100",
+    "storeOccupancy": "0",
+    "searchUpToQuark": "0"
+  },
+  "hf-task-mc-validation-rec_beauty": {
+    "hfEvSel.centralityMin": "0",
+    "hfEvSel.bcMarginForSoftwareTrigger": "100",
+    "hfEvSel.rctLabel": "CBT_hadronPID",
+    "hfEvSel.rctTreatLimitedAcceptanceAsBad": "0",
+    "processCollWithCentFTOM": "0",
+    "hfEvSel.ccdbPathSoftwareTrigger": "EventFiltering/Zorro/",
+    "hfEvSel.th2ConfigAxisInteractionRate": {
+      "values": [
+        500,
+        0,
+        50000
+      ]
     },
-    "mult-cent-table": {
-        "enabledTables": {
-            "labels_rows": [
-                "FV0Mults",
-                "FV0AOuterMults",
-                "FT0Mults",
-                "FDDMults",
-                "ZDCMults",
-                "TrackletMults",
-                "TPCMults",
-                "PVMults",
-                "MultsExtra",
-                "MultSelections",
-                "FV0MultZeqs",
-                "FT0MultZeqs",
-                "FDDMultZeqs",
-                "PVMultZeqs",
-                "GlobalMultZeqs",
-                "MFTMultZeqs",
-                "MultMCExtras",
-                "Mult2MCExtras",
-                "MFTMults",
-                "MultsGlobal",
-                "CentRun2V0Ms",
-                "CentRun2V0As",
-                "CentRun2SPDTrks",
-                "CentRun2SPDClss",
-                "CentRun2CL0s",
-                "CentRun2CL1s",
-                "CentFV0As",
-                "CentFT0Ms",
-                "CentFT0As",
-                "CentFT0Cs",
-                "CentFT0CVariant1s",
-                "CentFT0CVariant2s",
-                "CentFDDMs",
-                "CentNTPVs",
-                "CentNGlobals",
-                "CentMFTs",
-                "BCCentFT0Ms",
-                "BCCentFT0As",
-                "BCCentFT0Cs"
-            ],
-            "labels_cols": [
-                "enable"
-            ],
-            "values": [
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ],
-                [
-                    "-1"
-                ]
-            ]
-        },
-        "autoConfigureProcess": "false",
-        "doVertexZeq": "1",
-        "minPtGlobalTrack": "0.150000006",
-        "maxPtGlobalTrack": "1e+10",
-        "minNclsITSGlobalTrack": "5",
-        "minNclsITSibGlobalTrack": "1",
-        "ccdbPathVtxZ": "Centrality\/Calibration",
-        "ccdbPathCentrality": "Centrality\/Estimators",
-        "reconstructionPass": "",
-        "generatorName": "PYTHIA",
-        "embedINELgtZEROselection": "false",
-        "ccdburl": "http:\/\/alice-ccdb.cern.ch",
-        "processRun2": "false",
-        "processRun3": "true",
-        "processRun3WithGlobalCounters": "false",
-        "processMFT": "false",
-        "processMonteCarlo": "true",
-        "processMonteCarlo2Mults": "true",
-        "processCentralityRun2": "false",
-        "processCentralityRun3": "true"
+    "hfEvSel.nPvContributorsMin": "0",
+    "processCollWithCentFTOC": "0",
+    "hfEvSel.zPvPosMin": "-10",
+    "hfEvSel.th2ConfigAxisCent": {
+      "values": [
+        100,
+        0,
+        100
+      ]
     },
-    "qa-efficiency": {
-        "numSameCollision": "false",
-        "noFakesHits": "false",
-        "skipEventsWithoutTPCTracks": "false",
-        "skipParticlesFromBackgroundEvents": "false",
-        "maxProdRadius": "9999",
-        "nsigmaTPCDe": "3",
-        "doPositivePDG": "true",
-        "doNegativePDG": "true",
-        "do-el": "false",
-        "do-mu": "false",
-        "do-pi": "true",
-        "do-ka": "true",
-        "do-pr": "true",
-        "do-de": "false",
-        "do-tr": "false",
-        "do-he": "false",
-        "do-al": "false",
-        "checkForMothers": "false",
-        "mothersPDGs": {
-            "values": [
-                "3312",
-                "-3312"
-            ]
-        },
-        "keepOnlyHfParticles": "false",
-        "eventGeneratorType": "0",
-        "trackSelection": "true",
-        "globalTrackSelection": "3",
-        "nMinNumberOfContributors": "2",
-        "vertex-z-min": "-10",
-        "vertex-z-max": "10",
-        "applyPvZCutGenColl": "true",
-        "applyPvZCutInProcessMcWoColl": "true",
-        "ptBins": {
-            "values": [
-                "1000",
-                "0",
-                "25"
-            ]
-        },
-        "log-pt": "0",
-        "etaBins": {
-            "values": [
-                "160",
-                "-0.8",
-                "0.8"
-            ]
-        },
-        "phiBins": {
-            "values": [
-                "200",
-                "0",
-                "6.283999919891357"
-            ]
-        },
-        "yBins": {
-            "values": [
-                "1000",
-                "-2",
-                "2"
-            ]
-        },
-        "occBins": {
-            "values": [
-                "100",
-                "0",
-                "14000"
-            ]
-        },
-        "centBins": {
-            "values": [
-                "110",
-                "0",
-                "110"
-            ]
-        },
-        "radiusBins": {
-            "values": [
-                "200",
-                "0",
-                "100"
-            ]
-        },
-        "make-eff": "true",
-        "doPtEta": "false",
-        "doPtRadius": "false",
-        "applyEvSel": "2",
-        "applyTimeFrameBorderCut": "true",
-        "tracksIU": "false",
-        "itsPattern": "0",
-        "requireITS": "true",
-        "requireTPC": "true",
-        "requireGoldenChi2": "false",
-        "minITScl": "0",
-        "minNCrossedRowsTPC": "70",
-        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
-        "maxChi2PerClusterTPC": "4",
-        "maxChi2PerClusterITS": "36",
-        "maxDcaXY": "1",
-        "maxDcaZ": "1",
-        "minTPCNClsFound": "0",
-        "doPVContributorCut": "false",
-        "minDcaZ": "-1",
-        "minDcaXY": "-1",
-        "doOccupancyStudy": "false",
-        "useFT0OccEstimator": "false",
-        "processMC": "true",
-        "processMCWithoutCollisions": "false",
-        "processData": "false",
-        "processDataWithPID": "false",
-        "processHmpid": "false"
+    "hfEvSel.useItsRofBorderCut": "0",
+    "hfEvSel.rctCheckZDC": "0",
+    "hfEvSel.upcZdcTimeMin": "-2",
+    "hfEvSel.useTimeFrameBorderCut": "1",
+    "hfEvSel.requireGoodRct": "0",
+    "hfEvSel.useTvxTrigger": "1",
+    "hfEvSel.useNoCollInTimeRangeStandard": "0",
+    "hfEvSel.zPvPosMax": "10",
+    "hfEvSel.useOccupancyCut": "0",
+    "eventGeneratorType": "5",
+    "hfEvSel.chi2PvMax": "-1",
+    "hfEvSel.useIsGoodZvtxFT0vsPV": "0",
+    "hfEvSel.occupancyMax": "1000000",
+    "hfEvSel.useSel8Trigger": "1",
+    "hfEvSel.occEstimator": "1",
+    "hfEvSel.useNoCollInRofStandard": "0",
+    "hfEvSel.irSource": "",
+    "hfEvSel.upcZdcTimeMax": "2",
+    "processCollAssocWithCentFTOM": "0",
+    "hfEvSel.useNoSameBunchPileup": "0",
+    "processCollAssocWithCentFTOC": "0",
+    "processColl": "1",
+    "hfEvSel.triggerClass": "-1",
+    "hfEvSel.th2ConfigAxisOccupancy": {
+      "values": [
+        100,
+        0,
+        100000
+      ]
     },
-    "qa-efficiency_el_mu": {
-        "numSameCollision": "false",
-        "noFakesHits": "false",
-        "skipEventsWithoutTPCTracks": "false",
-        "skipParticlesFromBackgroundEvents": "false",
-        "maxProdRadius": "9999",
-        "nsigmaTPCDe": "3",
-        "doPositivePDG": "true",
-        "doNegativePDG": "true",
-        "do-el": "true",
-        "do-mu": "true",
-        "do-pi": "false",
-        "do-ka": "false",
-        "do-pr": "false",
-        "do-de": "false",
-        "do-tr": "false",
-        "do-he": "false",
-        "do-al": "false",
-        "checkForMothers": "false",
-        "mothersPDGs": {
-            "values": [
-                "3312",
-                "-3312"
-            ]
-        },
-        "keepOnlyHfParticles": "false",
-        "eventGeneratorType": "0",
-        "trackSelection": "true",
-        "globalTrackSelection": "3",
-        "nMinNumberOfContributors": "2",
-        "vertex-z-min": "-10",
-        "vertex-z-max": "10",
-        "applyPvZCutGenColl": "true",
-        "applyPvZCutInProcessMcWoColl": "true",
-        "ptBins": {
-            "values": [
-                "1000",
-                "0",
-                "25"
-            ]
-        },
-        "log-pt": "0",
-        "etaBins": {
-            "values": [
-                "160",
-                "-0.8",
-                "0.8"
-            ]
-        },
-        "phiBins": {
-            "values": [
-                "200",
-                "0",
-                "6.283999919891357"
-            ]
-        },
-        "yBins": {
-            "values": [
-                "1000",
-                "-2",
-                "2"
-            ]
-        },
-        "occBins": {
-            "values": [
-                "100",
-                "0",
-                "14000"
-            ]
-        },
-        "centBins": {
-            "values": [
-                "110",
-                "0",
-                "110"
-            ]
-        },
-        "radiusBins": {
-            "values": [
-                "200",
-                "0",
-                "100"
-            ]
-        },
-        "make-eff": "true",
-        "doPtEta": "false",
-        "doPtRadius": "false",
-        "applyEvSel": "2",
-        "applyTimeFrameBorderCut": "true",
-        "tracksIU": "false",
-        "itsPattern": "0",
-        "requireITS": "true",
-        "requireTPC": "true",
-        "requireGoldenChi2": "false",
-        "minITScl": "0",
-        "minNCrossedRowsTPC": "70",
-        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
-        "maxChi2PerClusterTPC": "4",
-        "maxChi2PerClusterITS": "36",
-        "maxDcaXY": "1",
-        "maxDcaZ": "1",
-        "minTPCNClsFound": "0",
-        "doPVContributorCut": "false",
-        "minDcaZ": "-1",
-        "minDcaXY": "-1",
-        "doOccupancyStudy": "false",
-        "useFT0OccEstimator": "false",
-        "processMC": "true",
-        "processMCWithoutCollisions": "false",
-        "processData": "false",
-        "processDataWithPID": "false",
-        "processHmpid": "false"
+    "hfEvSel.softwareTrigger": "",
+    "processCollAssoc": "1",
+    "hfEvSel.occupancyMin": "0",
+    "processEffNoCent": "0",
+    "hfEvSel.useNoCollInTimeRangeNarrow": "0",
+    "processEffCentFT0C": "0",
+    "hfEvSel.centralityMax": "100",
+    "storeOccupancy": "0",
+    "searchUpToQuark": "0"
+  },
+  "hf-task-mc-validation-gen_beauty": {
+    "processCentFT0C": "0",
+    "eventGeneratorType": "5",
+    "processNoCentSel": "1",
+    "processCentFT0M": "0",
+    "rejectParticlesFromBkgEvent": "0",
+    "storeOccupancy": "0"
+  },
+  "hf-task-mc-validation-gen_minimum_bias": {
+    "processCentFT0C": "0",
+    "eventGeneratorType": "0",
+    "processNoCentSel": "1",
+    "processCentFT0M": "0",
+    "rejectParticlesFromBkgEvent": "0",
+    "storeOccupancy": "0"
+  },
+  "hf-task-mc-validation-rec_minimum_bias": {
+    "hfEvSel.centralityMin": "0",
+    "hfEvSel.bcMarginForSoftwareTrigger": "100",
+    "hfEvSel.rctLabel": "CBT_hadronPID",
+    "hfEvSel.rctTreatLimitedAcceptanceAsBad": "0",
+    "processCollWithCentFTOM": "0",
+    "hfEvSel.ccdbPathSoftwareTrigger": "EventFiltering/Zorro/",
+    "hfEvSel.th2ConfigAxisInteractionRate": {
+      "values": [
+        500,
+        0,
+        50000
+      ]
     },
-    "qa-efficiency_beauty": {
-        "numSameCollision": "false",
-        "noFakesHits": "false",
-        "skipEventsWithoutTPCTracks": "false",
-        "skipParticlesFromBackgroundEvents": "false",
-        "maxProdRadius": "9999",
-        "nsigmaTPCDe": "3",
-        "doPositivePDG": "true",
-        "doNegativePDG": "true",
-        "do-el": "false",
-        "do-mu": "false",
-        "do-pi": "true",
-        "do-ka": "true",
-        "do-pr": "true",
-        "do-de": "false",
-        "do-tr": "false",
-        "do-he": "false",
-        "do-al": "false",
-        "checkForMothers": "false",
-        "mothersPDGs": {
-            "values": [
-                "3312",
-                "-3312"
-            ]
-        },
-        "keepOnlyHfParticles": "false",
-        "eventGeneratorType": "5",
-        "trackSelection": "true",
-        "globalTrackSelection": "3",
-        "nMinNumberOfContributors": "2",
-        "vertex-z-min": "-10",
-        "vertex-z-max": "10",
-        "applyPvZCutGenColl": "true",
-        "applyPvZCutInProcessMcWoColl": "true",
-        "ptBins": {
-            "values": [
-                "1000",
-                "0",
-                "25"
-            ]
-        },
-        "log-pt": "0",
-        "etaBins": {
-            "values": [
-                "160",
-                "-0.8",
-                "0.8"
-            ]
-        },
-        "phiBins": {
-            "values": [
-                "200",
-                "0",
-                "6.283999919891357"
-            ]
-        },
-        "yBins": {
-            "values": [
-                "1000",
-                "-2",
-                "2"
-            ]
-        },
-        "occBins": {
-            "values": [
-                "100",
-                "0",
-                "14000"
-            ]
-        },
-        "centBins": {
-            "values": [
-                "110",
-                "0",
-                "110"
-            ]
-        },
-        "radiusBins": {
-            "values": [
-                "200",
-                "0",
-                "100"
-            ]
-        },
-        "make-eff": "true",
-        "doPtEta": "false",
-        "doPtRadius": "false",
-        "applyEvSel": "2",
-        "applyTimeFrameBorderCut": "true",
-        "tracksIU": "false",
-        "itsPattern": "0",
-        "requireITS": "true",
-        "requireTPC": "true",
-        "requireGoldenChi2": "false",
-        "minITScl": "0",
-        "minNCrossedRowsTPC": "70",
-        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
-        "maxChi2PerClusterTPC": "4",
-        "maxChi2PerClusterITS": "36",
-        "maxDcaXY": "1",
-        "maxDcaZ": "1",
-        "minTPCNClsFound": "0",
-        "doPVContributorCut": "false",
-        "minDcaZ": "-1",
-        "minDcaXY": "-1",
-        "doOccupancyStudy": "false",
-        "useFT0OccEstimator": "false",
-        "processMC": "true",
-        "processMCWithoutCollisions": "false",
-        "processData": "false",
-        "processDataWithPID": "false",
-        "processHmpid": "false"
+    "hfEvSel.nPvContributorsMin": "0",
+    "processCollWithCentFTOC": "0",
+    "hfEvSel.zPvPosMin": "-10",
+    "hfEvSel.th2ConfigAxisCent": {
+      "values": [
+        100,
+        0,
+        100
+      ]
     },
-    "qa-efficiency_el_mu_beauty": {
-        "numSameCollision": "false",
-        "noFakesHits": "false",
-        "skipEventsWithoutTPCTracks": "false",
-        "skipParticlesFromBackgroundEvents": "false",
-        "maxProdRadius": "9999",
-        "nsigmaTPCDe": "3",
-        "doPositivePDG": "true",
-        "doNegativePDG": "true",
-        "do-el": "true",
-        "do-mu": "true",
-        "do-pi": "false",
-        "do-ka": "false",
-        "do-pr": "false",
-        "do-de": "false",
-        "do-tr": "false",
-        "do-he": "false",
-        "do-al": "false",
-        "checkForMothers": "false",
-        "mothersPDGs": {
-            "values": [
-                "3312",
-                "-3312"
-            ]
-        },
-        "keepOnlyHfParticles": "false",
-        "eventGeneratorType": "5",
-        "trackSelection": "true",
-        "globalTrackSelection": "3",
-        "nMinNumberOfContributors": "2",
-        "vertex-z-min": "-10",
-        "vertex-z-max": "10",
-        "applyPvZCutGenColl": "true",
-        "applyPvZCutInProcessMcWoColl": "true",
-        "ptBins": {
-            "values": [
-                "1000",
-                "0",
-                "25"
-            ]
-        },
-        "log-pt": "0",
-        "etaBins": {
-            "values": [
-                "160",
-                "-0.8",
-                "0.8"
-            ]
-        },
-        "phiBins": {
-            "values": [
-                "200",
-                "0",
-                "6.283999919891357"
-            ]
-        },
-        "yBins": {
-            "values": [
-                "1000",
-                "-2",
-                "2"
-            ]
-        },
-        "occBins": {
-            "values": [
-                "100",
-                "0",
-                "14000"
-            ]
-        },
-        "centBins": {
-            "values": [
-                "110",
-                "0",
-                "110"
-            ]
-        },
-        "radiusBins": {
-            "values": [
-                "200",
-                "0",
-                "100"
-            ]
-        },
-        "make-eff": "true",
-        "doPtEta": "false",
-        "doPtRadius": "false",
-        "applyEvSel": "2",
-        "applyTimeFrameBorderCut": "true",
-        "tracksIU": "false",
-        "itsPattern": "0",
-        "requireITS": "true",
-        "requireTPC": "true",
-        "requireGoldenChi2": "false",
-        "minITScl": "0",
-        "minNCrossedRowsTPC": "70",
-        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
-        "maxChi2PerClusterTPC": "4",
-        "maxChi2PerClusterITS": "36",
-        "maxDcaXY": "1",
-        "maxDcaZ": "1",
-        "minTPCNClsFound": "0",
-        "doPVContributorCut": "false",
-        "minDcaZ": "-1",
-        "minDcaXY": "-1",
-        "doOccupancyStudy": "false",
-        "useFT0OccEstimator": "false",
-        "processMC": "true",
-        "processMCWithoutCollisions": "false",
-        "processData": "false",
-        "processDataWithPID": "false",
-        "processHmpid": "false"
+    "hfEvSel.useItsRofBorderCut": "0",
+    "hfEvSel.rctCheckZDC": "0",
+    "hfEvSel.upcZdcTimeMin": "-2",
+    "hfEvSel.useTimeFrameBorderCut": "1",
+    "hfEvSel.requireGoodRct": "0",
+    "hfEvSel.useTvxTrigger": "1",
+    "hfEvSel.useNoCollInTimeRangeStandard": "0",
+    "hfEvSel.zPvPosMax": "10",
+    "hfEvSel.useOccupancyCut": "0",
+    "eventGeneratorType": "0",
+    "hfEvSel.chi2PvMax": "-1",
+    "hfEvSel.useIsGoodZvtxFT0vsPV": "0",
+    "hfEvSel.occupancyMax": "1000000",
+    "hfEvSel.useSel8Trigger": "1",
+    "hfEvSel.occEstimator": "1",
+    "hfEvSel.useNoCollInRofStandard": "0",
+    "hfEvSel.irSource": "",
+    "hfEvSel.upcZdcTimeMax": "2",
+    "processCollAssocWithCentFTOM": "0",
+    "hfEvSel.useNoSameBunchPileup": "0",
+    "processCollAssocWithCentFTOC": "0",
+    "processColl": "1",
+    "hfEvSel.triggerClass": "-1",
+    "hfEvSel.th2ConfigAxisOccupancy": {
+      "values": [
+        100,
+        0,
+        100000
+      ]
     },
-    "qa-efficiency_charm": {
-        "numSameCollision": "false",
-        "noFakesHits": "false",
-        "skipEventsWithoutTPCTracks": "false",
-        "skipParticlesFromBackgroundEvents": "false",
-        "maxProdRadius": "9999",
-        "nsigmaTPCDe": "3",
-        "doPositivePDG": "true",
-        "doNegativePDG": "true",
-        "do-el": "false",
-        "do-mu": "false",
-        "do-pi": "true",
-        "do-ka": "true",
-        "do-pr": "true",
-        "do-de": "false",
-        "do-tr": "false",
-        "do-he": "false",
-        "do-al": "false",
-        "checkForMothers": "false",
-        "mothersPDGs": {
-            "values": [
-                "3312",
-                "-3312"
-            ]
-        },
-        "keepOnlyHfParticles": "false",
-        "eventGeneratorType": "4",
-        "trackSelection": "true",
-        "globalTrackSelection": "3",
-        "nMinNumberOfContributors": "2",
-        "vertex-z-min": "-10",
-        "vertex-z-max": "10",
-        "applyPvZCutGenColl": "true",
-        "applyPvZCutInProcessMcWoColl": "true",
-        "ptBins": {
-            "values": [
-                "1000",
-                "0",
-                "25"
-            ]
-        },
-        "log-pt": "0",
-        "etaBins": {
-            "values": [
-                "160",
-                "-0.8",
-                "0.8"
-            ]
-        },
-        "phiBins": {
-            "values": [
-                "200",
-                "0",
-                "6.283999919891357"
-            ]
-        },
-        "yBins": {
-            "values": [
-                "1000",
-                "-2",
-                "2"
-            ]
-        },
-        "occBins": {
-            "values": [
-                "100",
-                "0",
-                "14000"
-            ]
-        },
-        "centBins": {
-            "values": [
-                "110",
-                "0",
-                "110"
-            ]
-        },
-        "radiusBins": {
-            "values": [
-                "200",
-                "0",
-                "100"
-            ]
-        },
-        "make-eff": "true",
-        "doPtEta": "false",
-        "doPtRadius": "false",
-        "applyEvSel": "2",
-        "applyTimeFrameBorderCut": "true",
-        "tracksIU": "false",
-        "itsPattern": "0",
-        "requireITS": "true",
-        "requireTPC": "true",
-        "requireGoldenChi2": "false",
-        "minITScl": "0",
-        "minNCrossedRowsTPC": "70",
-        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
-        "maxChi2PerClusterTPC": "4",
-        "maxChi2PerClusterITS": "36",
-        "maxDcaXY": "1",
-        "maxDcaZ": "1",
-        "minTPCNClsFound": "0",
-        "doPVContributorCut": "false",
-        "minDcaZ": "-1",
-        "minDcaXY": "-1",
-        "doOccupancyStudy": "false",
-        "useFT0OccEstimator": "false",
-        "processMC": "true",
-        "processMCWithoutCollisions": "false",
-        "processData": "false",
-        "processDataWithPID": "false",
-        "processHmpid": "false"
+    "hfEvSel.softwareTrigger": "",
+    "processCollAssoc": "1",
+    "hfEvSel.occupancyMin": "0",
+    "processEffNoCent": "0",
+    "hfEvSel.useNoCollInTimeRangeNarrow": "0",
+    "processEffCentFT0C": "0",
+    "hfEvSel.centralityMax": "100",
+    "storeOccupancy": "0",
+    "searchUpToQuark": "0"
+  },
+  "qa-efficiency_charm": {
+    "requireGoldenChi2": "0",
+    "vertex-z-max": "10",
+    "minNCrossedRowsOverFindableClustersTPC": "0.8",
+    "nMinNumberOfContributors": "2",
+    "tracksIU": "0",
+    "skipParticlesFromBackgroundEvents": "0",
+    "itsPattern": "0",
+    "maxDcaZ": "100",
+    "doNegativePDG": "1",
+    "do-al": "0",
+    "checkForMothers": "0",
+    "mothersPDGs": {
+      "values": [
+        3312,
+        -3312
+      ]
     },
-    "qa-efficiency_el_mu_charm": {
-        "numSameCollision": "false",
-        "noFakesHits": "false",
-        "skipEventsWithoutTPCTracks": "false",
-        "skipParticlesFromBackgroundEvents": "false",
-        "maxProdRadius": "9999",
-        "nsigmaTPCDe": "3",
-        "doPositivePDG": "true",
-        "doNegativePDG": "true",
-        "do-el": "true",
-        "do-mu": "true",
-        "do-pi": "false",
-        "do-ka": "false",
-        "do-pr": "false",
-        "do-de": "false",
-        "do-tr": "false",
-        "do-he": "false",
-        "do-al": "false",
-        "checkForMothers": "false",
-        "mothersPDGs": {
-            "values": [
-                "3312",
-                "-3312"
-            ]
-        },
-        "keepOnlyHfParticles": "false",
-        "eventGeneratorType": "4",
-        "trackSelection": "true",
-        "globalTrackSelection": "3",
-        "nMinNumberOfContributors": "2",
-        "vertex-z-min": "-10",
-        "vertex-z-max": "10",
-        "applyPvZCutGenColl": "true",
-        "applyPvZCutInProcessMcWoColl": "true",
-        "ptBins": {
-            "values": [
-                "1000",
-                "0",
-                "25"
-            ]
-        },
-        "log-pt": "0",
-        "etaBins": {
-            "values": [
-                "160",
-                "-0.8",
-                "0.8"
-            ]
-        },
-        "phiBins": {
-            "values": [
-                "200",
-                "0",
-                "6.283999919891357"
-            ]
-        },
-        "yBins": {
-            "values": [
-                "1000",
-                "-2",
-                "2"
-            ]
-        },
-        "occBins": {
-            "values": [
-                "100",
-                "0",
-                "14000"
-            ]
-        },
-        "centBins": {
-            "values": [
-                "110",
-                "0",
-                "110"
-            ]
-        },
-        "radiusBins": {
-            "values": [
-                "200",
-                "0",
-                "100"
-            ]
-        },
-        "make-eff": "true",
-        "doPtEta": "false",
-        "doPtRadius": "false",
-        "applyEvSel": "2",
-        "applyTimeFrameBorderCut": "true",
-        "tracksIU": "false",
-        "itsPattern": "0",
-        "requireITS": "true",
-        "requireTPC": "true",
-        "requireGoldenChi2": "false",
-        "minITScl": "0",
-        "minNCrossedRowsTPC": "70",
-        "minNCrossedRowsOverFindableClustersTPC": "0.800000012",
-        "maxChi2PerClusterTPC": "4",
-        "maxChi2PerClusterITS": "36",
-        "maxDcaXY": "1",
-        "maxDcaZ": "1",
-        "minTPCNClsFound": "0",
-        "doPVContributorCut": "false",
-        "minDcaZ": "-1",
-        "minDcaXY": "-1",
-        "doOccupancyStudy": "false",
-        "useFT0OccEstimator": "false",
-        "processMC": "true",
-        "processMCWithoutCollisions": "false",
-        "processData": "false",
-        "processDataWithPID": "false",
-        "processHmpid": "false"
+    "minNCrossedRowsTPC": "70",
+    "do-el": "0",
+    "do-mu": "0",
+    "minDcaZ": "-1",
+    "keepOnlyHfParticles": "0",
+    "yBins": {
+      "values": [
+        1000,
+        -2,
+        2
+      ]
     },
-    "internal-dpl-aod-writer": "",
-    "internal-dpl-aod-global-analysis-file-sink": "",
-    "internal-dpl-injected-dummy-sink": ""
+    "occBins": {
+      "values": [
+        100,
+        0,
+        14000
+      ]
+    },
+    "doPVContributorCut": "0",
+    "nsigmaTPCDe": "3",
+    "do-pr": "1",
+    "minTPCNClsFound": "0",
+    "processData": "0",
+    "do-tr": "0",
+    "centBins": {
+      "values": [
+        110,
+        0,
+        110
+      ]
+    },
+    "requireTPC": "1",
+    "do-de": "0",
+    "log-pt": "0",
+    "vertex-z-min": "-10",
+    "maxChi2PerClusterITS": "36",
+    "processHmpid": "0",
+    "etaBins": {
+      "values": [
+        160,
+        -0.8,
+        0.8
+      ]
+    },
+    "useFT0OccEstimator": "0",
+    "phiBins": {
+      "values": [
+        200,
+        0,
+        6.283999919891357
+      ]
+    },
+    "do-he": "0",
+    "processDataWithPID": "0",
+    "do-pi": "1",
+    "ptBins": {
+      "values": [
+        1000,
+        0,
+        25
+      ]
+    },
+    "applyPvZCutGenColl": "1",
+    "skipEventsWithoutTPCTracks": "0",
+    "doPtEta": "0",
+    "globalTrackSelection": "0",
+    "processMCWithoutCollisions": "0",
+    "make-eff": "1",
+    "radiusBins": {
+      "values": [
+        200,
+        0,
+        100
+      ]
+    },
+    "applyTimeFrameBorderCut": "0",
+    "doPtRadius": "0",
+    "minDcaXY": "-1",
+    "doPositivePDG": "1",
+    "eventGeneratorType": "4",
+    "doOccupancyStudy": "0",
+    "do-ka": "1",
+    "noFakesHits": "0",
+    "minITScl": "0",
+    "maxDcaXY": "100",
+    "maxProdRadius": "9999",
+    "applyPvZCutInProcessMcWoColl": "1",
+    "trackSelection": "1",
+    "requireITS": "1",
+    "processMC": "1",
+    "numSameCollision": "0",
+    "maxChi2PerClusterTPC": "4",
+    "applyEvSel": "0"
+  },
+  "qa-efficiency_minbias": {
+    "requireGoldenChi2": "0",
+    "vertex-z-max": "10",
+    "minNCrossedRowsOverFindableClustersTPC": "0.8",
+    "nMinNumberOfContributors": "2",
+    "tracksIU": "0",
+    "skipParticlesFromBackgroundEvents": "0",
+    "itsPattern": "0",
+    "maxDcaZ": "100",
+    "doNegativePDG": "1",
+    "do-al": "0",
+    "checkForMothers": "0",
+    "mothersPDGs": {
+      "values": [
+        3312,
+        -3312
+      ]
+    },
+    "minNCrossedRowsTPC": "70",
+    "do-el": "0",
+    "do-mu": "0",
+    "minDcaZ": "-1",
+    "keepOnlyHfParticles": "0",
+    "yBins": {
+      "values": [
+        1000,
+        -2,
+        2
+      ]
+    },
+    "occBins": {
+      "values": [
+        100,
+        0,
+        14000
+      ]
+    },
+    "doPVContributorCut": "0",
+    "nsigmaTPCDe": "3",
+    "do-pr": "1",
+    "minTPCNClsFound": "0",
+    "processData": "0",
+    "do-tr": "0",
+    "centBins": {
+      "values": [
+        110,
+        0,
+        110
+      ]
+    },
+    "requireTPC": "1",
+    "do-de": "0",
+    "log-pt": "0",
+    "vertex-z-min": "-10",
+    "maxChi2PerClusterITS": "36",
+    "processHmpid": "0",
+    "etaBins": {
+      "values": [
+        160,
+        -0.8,
+        0.8
+      ]
+    },
+    "useFT0OccEstimator": "0",
+    "phiBins": {
+      "values": [
+        200,
+        0,
+        6.283999919891357
+      ]
+    },
+    "do-he": "0",
+    "processDataWithPID": "0",
+    "do-pi": "1",
+    "ptBins": {
+      "values": [
+        1000,
+        0,
+        25
+      ]
+    },
+    "applyPvZCutGenColl": "1",
+    "skipEventsWithoutTPCTracks": "0",
+    "doPtEta": "0",
+    "globalTrackSelection": "0",
+    "processMCWithoutCollisions": "0",
+    "make-eff": "1",
+    "radiusBins": {
+      "values": [
+        200,
+        0,
+        100
+      ]
+    },
+    "applyTimeFrameBorderCut": "0",
+    "doPtRadius": "0",
+    "minDcaXY": "-1",
+    "doPositivePDG": "1",
+    "eventGeneratorType": "0",
+    "doOccupancyStudy": "0",
+    "do-ka": "1",
+    "noFakesHits": "0",
+    "minITScl": "0",
+    "maxDcaXY": "100",
+    "maxProdRadius": "9999",
+    "applyPvZCutInProcessMcWoColl": "1",
+    "trackSelection": "1",
+    "requireITS": "1",
+    "processMC": "1",
+    "numSameCollision": "0",
+    "maxChi2PerClusterTPC": "4",
+    "applyEvSel": "0"
+  },
+  "qa-efficiency_minBiasWoCollAssoc": {
+    "requireGoldenChi2": "0",
+    "vertex-z-max": "10",
+    "minNCrossedRowsOverFindableClustersTPC": "0.8",
+    "nMinNumberOfContributors": "2",
+    "tracksIU": "0",
+    "skipParticlesFromBackgroundEvents": "0",
+    "itsPattern": "0",
+    "maxDcaZ": "100",
+    "doNegativePDG": "1",
+    "do-al": "0",
+    "checkForMothers": "0",
+    "mothersPDGs": {
+      "values": [
+        3312,
+        -3312
+      ]
+    },
+    "minNCrossedRowsTPC": "70",
+    "do-el": "0",
+    "do-mu": "0",
+    "minDcaZ": "-1",
+    "keepOnlyHfParticles": "0",
+    "yBins": {
+      "values": [
+        1000,
+        -2,
+        2
+      ]
+    },
+    "occBins": {
+      "values": [
+        100,
+        0,
+        14000
+      ]
+    },
+    "doPVContributorCut": "0",
+    "nsigmaTPCDe": "3",
+    "do-pr": "1",
+    "minTPCNClsFound": "0",
+    "processData": "0",
+    "do-tr": "0",
+    "centBins": {
+      "values": [
+        110,
+        0,
+        110
+      ]
+    },
+    "requireTPC": "1",
+    "do-de": "0",
+    "log-pt": "0",
+    "vertex-z-min": "-10",
+    "maxChi2PerClusterITS": "36",
+    "processHmpid": "0",
+    "etaBins": {
+      "values": [
+        160,
+        -0.8,
+        0.8
+      ]
+    },
+    "useFT0OccEstimator": "0",
+    "phiBins": {
+      "values": [
+        200,
+        0,
+        6.283999919891357
+      ]
+    },
+    "do-he": "0",
+    "processDataWithPID": "0",
+    "do-pi": "1",
+    "ptBins": {
+      "values": [
+        1000,
+        0,
+        25
+      ]
+    },
+    "applyPvZCutGenColl": "1",
+    "skipEventsWithoutTPCTracks": "0",
+    "doPtEta": "0",
+    "globalTrackSelection": "0",
+    "processMCWithoutCollisions": "1",
+    "make-eff": "1",
+    "radiusBins": {
+      "values": [
+        200,
+        0,
+        100
+      ]
+    },
+    "applyTimeFrameBorderCut": "0",
+    "doPtRadius": "0",
+    "minDcaXY": "-1",
+    "doPositivePDG": "1",
+    "eventGeneratorType": "0",
+    "doOccupancyStudy": "0",
+    "do-ka": "1",
+    "noFakesHits": "0",
+    "minITScl": "0",
+    "maxDcaXY": "100",
+    "maxProdRadius": "9999",
+    "applyPvZCutInProcessMcWoColl": "0",
+    "trackSelection": "1",
+    "requireITS": "1",
+    "processMC": "0",
+    "numSameCollision": "0",
+    "maxChi2PerClusterTPC": "4",
+    "applyEvSel": "0"
+  },
+  "qa-efficiency_beautyWoCollAssoc": {
+    "requireGoldenChi2": "0",
+    "vertex-z-max": "10",
+    "minNCrossedRowsOverFindableClustersTPC": "0.8",
+    "nMinNumberOfContributors": "2",
+    "tracksIU": "0",
+    "skipParticlesFromBackgroundEvents": "0",
+    "itsPattern": "0",
+    "maxDcaZ": "100",
+    "doNegativePDG": "1",
+    "do-al": "0",
+    "checkForMothers": "0",
+    "mothersPDGs": {
+      "values": [
+        3312,
+        -3312
+      ]
+    },
+    "minNCrossedRowsTPC": "70",
+    "do-el": "0",
+    "do-mu": "0",
+    "minDcaZ": "-1",
+    "keepOnlyHfParticles": "0",
+    "yBins": {
+      "values": [
+        1000,
+        -2,
+        2
+      ]
+    },
+    "occBins": {
+      "values": [
+        100,
+        0,
+        14000
+      ]
+    },
+    "doPVContributorCut": "0",
+    "nsigmaTPCDe": "3",
+    "do-pr": "1",
+    "minTPCNClsFound": "0",
+    "processData": "0",
+    "do-tr": "0",
+    "centBins": {
+      "values": [
+        110,
+        0,
+        110
+      ]
+    },
+    "requireTPC": "1",
+    "do-de": "0",
+    "log-pt": "0",
+    "vertex-z-min": "-10",
+    "maxChi2PerClusterITS": "36",
+    "processHmpid": "0",
+    "etaBins": {
+      "values": [
+        160,
+        -0.8,
+        0.8
+      ]
+    },
+    "useFT0OccEstimator": "0",
+    "phiBins": {
+      "values": [
+        200,
+        0,
+        6.283999919891357
+      ]
+    },
+    "do-he": "0",
+    "processDataWithPID": "0",
+    "do-pi": "1",
+    "ptBins": {
+      "values": [
+        1000,
+        0,
+        25
+      ]
+    },
+    "applyPvZCutGenColl": "1",
+    "skipEventsWithoutTPCTracks": "0",
+    "doPtEta": "0",
+    "globalTrackSelection": "0",
+    "processMCWithoutCollisions": "1",
+    "make-eff": "1",
+    "radiusBins": {
+      "values": [
+        200,
+        0,
+        100
+      ]
+    },
+    "applyTimeFrameBorderCut": "0",
+    "doPtRadius": "0",
+    "minDcaXY": "-1",
+    "doPositivePDG": "1",
+    "eventGeneratorType": "5",
+    "doOccupancyStudy": "0",
+    "do-ka": "1",
+    "noFakesHits": "0",
+    "minITScl": "0",
+    "maxDcaXY": "100",
+    "maxProdRadius": "9999",
+    "applyPvZCutInProcessMcWoColl": "0",
+    "trackSelection": "1",
+    "requireITS": "1",
+    "processMC": "0",
+    "numSameCollision": "0",
+    "maxChi2PerClusterTPC": "4",
+    "applyEvSel": "0"
+  },
+  "qa-efficiency_charmWoCollAssoc": {
+    "requireGoldenChi2": "0",
+    "vertex-z-max": "10",
+    "minNCrossedRowsOverFindableClustersTPC": "0.8",
+    "nMinNumberOfContributors": "2",
+    "tracksIU": "0",
+    "skipParticlesFromBackgroundEvents": "0",
+    "itsPattern": "0",
+    "maxDcaZ": "100",
+    "doNegativePDG": "1",
+    "do-al": "0",
+    "checkForMothers": "0",
+    "mothersPDGs": {
+      "values": [
+        3312,
+        -3312
+      ]
+    },
+    "minNCrossedRowsTPC": "70",
+    "do-el": "0",
+    "do-mu": "0",
+    "minDcaZ": "-1",
+    "keepOnlyHfParticles": "0",
+    "yBins": {
+      "values": [
+        1000,
+        -2,
+        2
+      ]
+    },
+    "occBins": {
+      "values": [
+        100,
+        0,
+        14000
+      ]
+    },
+    "doPVContributorCut": "0",
+    "nsigmaTPCDe": "3",
+    "do-pr": "1",
+    "minTPCNClsFound": "0",
+    "processData": "0",
+    "do-tr": "0",
+    "centBins": {
+      "values": [
+        110,
+        0,
+        110
+      ]
+    },
+    "requireTPC": "1",
+    "do-de": "0",
+    "log-pt": "0",
+    "vertex-z-min": "-10",
+    "maxChi2PerClusterITS": "36",
+    "processHmpid": "0",
+    "etaBins": {
+      "values": [
+        160,
+        -0.8,
+        0.8
+      ]
+    },
+    "useFT0OccEstimator": "0",
+    "phiBins": {
+      "values": [
+        200,
+        0,
+        6.283999919891357
+      ]
+    },
+    "do-he": "0",
+    "processDataWithPID": "0",
+    "do-pi": "1",
+    "ptBins": {
+      "values": [
+        1000,
+        0,
+        25
+      ]
+    },
+    "applyPvZCutGenColl": "1",
+    "skipEventsWithoutTPCTracks": "0",
+    "doPtEta": "0",
+    "globalTrackSelection": "0",
+    "processMCWithoutCollisions": "1",
+    "make-eff": "1",
+    "radiusBins": {
+      "values": [
+        200,
+        0,
+        100
+      ]
+    },
+    "applyTimeFrameBorderCut": "0",
+    "doPtRadius": "0",
+    "minDcaXY": "-1",
+    "doPositivePDG": "1",
+    "eventGeneratorType": "4",
+    "doOccupancyStudy": "0",
+    "do-ka": "1",
+    "noFakesHits": "0",
+    "minITScl": "0",
+    "maxDcaXY": "100",
+    "maxProdRadius": "9999",
+    "applyPvZCutInProcessMcWoColl": "0",
+    "trackSelection": "1",
+    "requireITS": "1",
+    "processMC": "0",
+    "numSameCollision": "0",
+    "maxChi2PerClusterTPC": "4",
+    "applyEvSel": "0"
+  },
+  "qa-efficiency_beauty": {
+    "requireGoldenChi2": "0",
+    "vertex-z-max": "10",
+    "minNCrossedRowsOverFindableClustersTPC": "0.8",
+    "nMinNumberOfContributors": "2",
+    "tracksIU": "0",
+    "skipParticlesFromBackgroundEvents": "0",
+    "itsPattern": "0",
+    "maxDcaZ": "100",
+    "doNegativePDG": "1",
+    "do-al": "0",
+    "checkForMothers": "0",
+    "mothersPDGs": {
+      "values": [
+        3312,
+        -3312
+      ]
+    },
+    "minNCrossedRowsTPC": "70",
+    "do-el": "0",
+    "do-mu": "0",
+    "minDcaZ": "-1",
+    "keepOnlyHfParticles": "0",
+    "yBins": {
+      "values": [
+        1000,
+        -2,
+        2
+      ]
+    },
+    "occBins": {
+      "values": [
+        100,
+        0,
+        14000
+      ]
+    },
+    "doPVContributorCut": "0",
+    "nsigmaTPCDe": "3",
+    "do-pr": "1",
+    "minTPCNClsFound": "0",
+    "processData": "0",
+    "do-tr": "0",
+    "centBins": {
+      "values": [
+        110,
+        0,
+        110
+      ]
+    },
+    "requireTPC": "1",
+    "do-de": "0",
+    "log-pt": "0",
+    "vertex-z-min": "-10",
+    "maxChi2PerClusterITS": "36",
+    "processHmpid": "0",
+    "etaBins": {
+      "values": [
+        160,
+        -0.8,
+        0.8
+      ]
+    },
+    "useFT0OccEstimator": "0",
+    "phiBins": {
+      "values": [
+        200,
+        0,
+        6.283999919891357
+      ]
+    },
+    "do-he": "0",
+    "processDataWithPID": "0",
+    "do-pi": "1",
+    "ptBins": {
+      "values": [
+        1000,
+        0,
+        25
+      ]
+    },
+    "applyPvZCutGenColl": "1",
+    "skipEventsWithoutTPCTracks": "0",
+    "doPtEta": "0",
+    "globalTrackSelection": "0",
+    "processMCWithoutCollisions": "0",
+    "make-eff": "1",
+    "radiusBins": {
+      "values": [
+        200,
+        0,
+        100
+      ]
+    },
+    "applyTimeFrameBorderCut": "0",
+    "doPtRadius": "0",
+    "minDcaXY": "-1",
+    "doPositivePDG": "1",
+    "eventGeneratorType": "5",
+    "doOccupancyStudy": "0",
+    "do-ka": "1",
+    "noFakesHits": "0",
+    "minITScl": "0",
+    "maxDcaXY": "100",
+    "maxProdRadius": "9999",
+    "applyPvZCutInProcessMcWoColl": "1",
+    "trackSelection": "1",
+    "requireITS": "1",
+    "processMC": "1",
+    "numSameCollision": "0",
+    "maxChi2PerClusterTPC": "4",
+    "applyEvSel": "0"
+  },
+  "track-selection": {
+    "ptMax": "1e+10",
+    "produceTable": "-1",
+    "etaMin": "-0.8",
+    "isRun3": "1",
+    "itsMatching": "1",
+    "etaMax": "0.8",
+    "compatibilityIU": "0",
+    "dcaSetup": "0",
+    "ptMin": "0.1",
+    "produceFBextendedTable": "-1"
+  },
+  "mc-collision-converter": {},
+  "tracks-extra-spawner": {},
+  "tracks-extra-v002-converter": {
+    "processV000ToV002": "0",
+    "processV001ToV002": "1"
+  },
+  "mult-cent-table": {
+    "generatorName": "PYTHIA",
+    "processRun3": "1",
+    "processRun2": "0",
+    "minNclsMFTTrack": "5",
+    "enabledTables": {
+      "values": [
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ]
+      ]
+    },
+    "maxPtGlobalTrack": "1e+10",
+    "doNTrackStudies": "1",
+    "ccdbPathCentrality": "Centrality/Estimators",
+    "doVertexZeq": "1",
+    "ccdbPathVtxZ": "Centrality/Calibration",
+    "minNclsITSibGlobalTrack": "1",
+    "reconstructionPass": "",
+    "minNclsITSGlobalTrack": "5",
+    "processMonteCarlo": "1",
+    "processRun3WithGlobalCounters": "0",
+    "minEtaMFTTrack": "-3.9",
+    "processMFT": "0",
+    "processCentralityRun2": "0",
+    "processMonteCarlo2Mults": "1",
+    "embedINELgtZEROselection": "0",
+    "minPtGlobalTrack": "0.15",
+    "maxDCAxyToPVMFTTrack": "2",
+    "maxEtaMFTTrack": "-2",
+    "autoConfigureProcess": "0",
+    "ccdburl": "http://alice-ccdb.cern.ch",
+    "processCentralityRun3": "1"
+  },
+  "eventselection-run3": {
+    "timestamp.fatalOnInvalidTimestamp": "0",
+    "evselOpts.NumberOfOrbitsPerTF": "-1",
+    "evselOpts.TimeRangeVetoOnCollNarrow": "0.25",
+    "evselOpts.VzDiffNsigma": "3",
+    "evselOpts.maxDiffZvtxFT0vsPV": "3",
+    "bcselOpts.checkRunDurationLimits": "0",
+    "evselOpts.amIneeded": "-1",
+    "evselOpts.EpsilonVzDiffVetoInROF": "0.3",
+    "evselOpts.isMC": "-1",
+    "bcselOpts.ITSROFrameStartBorderMargin": "-1",
+    "timestamp.isRun2MC": "-1",
+    "bcselOpts.TimeFrameStartBorderMargin": "-1",
+    "evselOpts.FT0CamplPerCollCutVetoOnCollInROF": "5000",
+    "timestamp.orbit-reset-path": "CTP/Calib/OrbitReset",
+    "evselOpts.TimeIntervalForOccupancyCalculationMin": "-40",
+    "evselOpts.TimeRangeVetoOnCollStrict": "10",
+    "bcselOpts.maxInactiveChipsPerLayer": {
+      "values": [
+        8,
+        8,
+        8,
+        111,
+        111,
+        195,
+        195
+      ]
+    },
+    "lumiOpts.amIneeded": "-1",
+    "evselOpts.confSigmaBCforHighPtTracks": "4",
+    "evselOpts.FT0CamplPerCollCutVetoOnCollInTimeRange": "8000",
+    "bcselOpts.ITSROFrameEndBorderMargin": "-1",
+    "evselOpts.VzDiffMargin": "0.2",
+    "bcselOpts.amIneeded": "-1",
+    "evselOpts.TimeIntervalForOccupancyCalculationMax": "100",
+    "ccdburl": "http://alice-ccdb.cern.ch",
+    "evselOpts.muonSelection": "0",
+    "evselOpts.UseWeightsForOccupancyEstimator": "1",
+    "timestamp.verbose": "0",
+    "bcselOpts.TimeFrameEndBorderMargin": "-1",
+    "bcselOpts.NumberOfOrbitsPerTF": "-1"
+  },
+  "propagation-service": {
+    "trackTuner.updateCurvature": "0",
+    "cascadeBuilderOpts.mc_findableDetachedCascade": "0",
+    "processMonteCarloWithPID": "0",
+    "v0BuilderOpts.mc_addGeneratedGammaMakeCollinear": "1",
+    "eventSelectOpts.rejectITSROFBorder": "0",
+    "ccdb.lutPath": "GLO/Param/MatLUTInner",
+    "v0BuilderOpts.mc_addGeneratedK0Short": "1",
+    "cascadeBuilderOpts.dcabachtopv": "0.05",
+    "trackTuner.updateTrackCovMat": "0",
+    "cascadeBuilderOpts.kfConstructMethod": "2",
+    "v0BuilderOpts.mc_addGeneratedLambda": "1",
+    "cascadeBuilderOpts.casccospa": "0.95",
+    "preSelectOpts.lifetimeCut": {
+      "values": [
+        [
+          200,
+          200,
+          200,
+          200
+        ]
+      ]
+    },
+    "eventSelectOpts.cfgApplyRCTrequirement": "0",
+    "trackPropagation.useTrackTuner": "0",
+    "eventSelectOpts.requireTriggerTVX": "0",
+    "trackTuner.pathInputFile": "",
+    "trackTuner.updateCurvatureIU": "0",
+    "v0BuilderOpts.minCrossedRows": "50",
+    "trackPropagation.trackTunerConfigSource": "1",
+    "refitWithMaterialCorrection": "0",
+    "processRealData": "0",
+    "trackTuner.usePvRefitCorrections": "0",
+    "v0BuilderOpts.mc_addGeneratedGamma": "0",
+    "v0BuilderOpts.moveTPCOnlyTracks": "1",
+    "ccdb.ccdb-url": "http://alice-ccdb.cern.ch",
+    "enabledTables": {
+      "values": [
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ]
+      ]
+    },
+    "v0BuilderOpts.mc_keepOnlyPhysicalPrimary": "0",
+    "trackTuner.nameInputFile": "",
+    "v0BuilderOpts.maxDaughterEta": "5",
+    "useV0BufferForCascades": "0",
+    "v0BuilderOpts.mc_addGeneratedAntiLambda": "1",
+    "v0BuilderOpts.v0cospa": "0.95",
+    "deduplicationAlgorithm": "1",
+    "cascadeBuilderOpts.lambdaMassWindow": "0.01",
+    "trackTuner.updatePulls": "0",
+    "preSelectOpts.massCutLambda": {
+      "values": [
+        [
+          0.0011751799611374736,
+          0.00012409899500198662,
+          0.005479369778186083,
+          0.30800899863243103
+        ]
+      ]
+    },
+    "eventSelectOpts.cfgTreatLimitedAcceptanceAsBad": "0",
+    "preSelectOpts.massCutK0": {
+      "values": [
+        [
+          0.0028188200667500496,
+          0.0011405700352042913,
+          0.0017213800456374884,
+          0.5002620220184326
+        ]
+      ]
+    },
+    "trackTuner.pathFileQoverPt": "",
+    "trackTuner.qOverPtMC": "-1",
+    "cascadeBuilderOpts.kfDoDCAFitterPreMinimCasc": "1",
+    "v0BuilderOpts.dcapostopv": "0.05",
+    "preSelectOpts.massCutPhoton": "200",
+    "ccdb.grpmagPath": "GLO/Config/GRPMagField",
+    "ccdb.grpPath": "GLO/GRP/GRP",
+    "cascadeBuilderOpts.mc_populateCascMCCoresAsymmetric": "0",
+    "trackTuner.autoDetectDcaCalib": "0",
+    "trackTuner.qOverPtData": "-1",
+    "v0BuilderOpts.mc_treatPiToMuDecays": "1",
+    "trackTuner.debugInfo": "0",
+    "trackPropagation.minPropagationDistance": "5",
+    "ccdburl": "http://alice-ccdb.cern.ch",
+    "cascadeBuilderOpts.mc_keepOnlyPhysicalPrimary": "0",
+    "cascadeBuilderOpts.mc_addGeneratedXiMinus": "1",
+    "cascadeBuilderOpts.minCrossedRows": "50",
+    "preSelectOpts.preselectedSpecies": {
+      "values": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    "cascadeBuilderOpts.maxDaughterEta": "5",
+    "cascadeBuilderOpts.useCascadeMomentumAtPrimVtx": "0",
+    "cascadeBuilderOpts.mc_addGeneratedOmegaPlus": "1",
+    "cascadeBuilderOpts.kfUseV0MassConstraint": "1",
+    "trackPropagation.fillTrackTunerTable": "0",
+    "v0BuilderOpts.v0radius": "0.9",
+    "v0BuilderOpts.dcanegtopv": "0.05",
+    "cascadeBuilderOpts.mc_addGeneratedOmegaMinus": "1",
+    "eventSelectOpts.maxZVtxPosition": "10",
+    "ccdb.mVtxPath": "GLO/Calib/MeanVertex",
+    "preSelectOpts.maxTPCpidNsigma": "5",
+    "trackTuner.updateTrackDCAs": "0",
+    "cascadeBuilderOpts.kfTuneForOmega": "0",
+    "eventSelectOpts.cfgCheckZDC": "0",
+    "preSelectOpts.massWindowSafetyMargin": "0.001",
+    "eventSelectOpts.fillOnlySelectedCollisions": "0",
+    "cascadeBuilderOpts.mc_addGeneratedXiPlus": "1",
+    "preSelectOpts.massCutXi": {
+      "values": [
+        [
+          0.0014320999616757035,
+          0.00020356099412310869,
+          0.002431869972497225,
+          0.79966801404953
+        ]
+      ]
+    },
+    "trackPropagation.trackTunerParams": "debugInfo=0|updateTrackDCAs=1|updateTrackCovMat=1|updateCurvature=0|updateCurvatureIU=0|updatePulls=0|isInputFileFromCCDB=1|pathInputFile=Users/m/mfaggin/test/inputsTrackTuner/PbPb2022|nameInputFile=trackTuner_DataLHC22sPass5_McLHC22l1b2_run529397.root|pathFileQoverPt=Users/h/hsharma/qOverPtGraphs|nameFileQoverPt=D0sigma_Data_removal_itstps_MC_LHC22b1b.root|usePvRefitCorrections=0|qOverPtMC=-1.|qOverPtData=-1.",
+    "processRealDataWithPID": "0",
+    "eventSelectOpts.rejectTFBorder": "0",
+    "cascadeBuilderOpts.cascradius": "0.9",
+    "cascadeBuilderOpts.mc_treatPiToMuDecays": "1",
+    "v0BuilderOpts.mc_populateV0MCCoresSymmetric": "1",
+    "preSelectOpts.massWindownumberOfSigmas": "200",
+    "v0BuilderOpts.dcav0dau": "1",
+    "cascadeBuilderOpts.mc_rapidityWindow": "0.5",
+    "trackTuner.isInputFileFromCCDB": "0",
+    "eventSelectOpts.cfgRCTLabel": "",
+    "preSelectOpts.massCutOm": {
+      "values": [
+        [
+          0.0014320999616757035,
+          0.00020356099412310869,
+          0.002431869972497225,
+          0.79966801404953
+        ]
+      ]
+    },
+    "cascadeBuilderOpts.dcacascdau": "1",
+    "processMonteCarlo": "1",
+    "v0BuilderOpts.mc_populateV0MCCoresAsymmetric": "0",
+    "trackTuner.nPhiBins": "0",
+    "cascadeBuilderOpts.mc_populateCascMCCoresSymmetric": "1",
+    "v0BuilderOpts.generatePhotonCandidates": "0",
+    "v0BuilderOpts.mc_rapidityWindow": "0.5",
+    "eventSelectOpts.rejectSameBunchPileup": "0",
+    "trackPropagation.axisPtQA": {
+      "values": [
+        0,
+        0,
+        0.10000000149011612,
+        0.20000000298023224,
+        0.30000001192092896,
+        0.4000000059604645,
+        0.5,
+        0.6000000238418579,
+        0.699999988079071,
+        0.800000011920929,
+        0.8999999761581421,
+        1,
+        1.100000023841858,
+        1.2000000476837158,
+        1.2999999523162842,
+        1.399999976158142,
+        1.5,
+        1.600000023841858,
+        1.7000000476837158,
+        1.7999999523162842,
+        1.899999976158142,
+        2,
+        2.200000047683716,
+        2.4000000953674316,
+        2.5999999046325684,
+        2.799999952316284,
+        3,
+        3.200000047683716,
+        3.4000000953674316,
+        3.5999999046325684,
+        3.799999952316284,
+        4,
+        4.400000095367432,
+        4.800000190734863,
+        5.199999809265137,
+        5.599999904632568,
+        6,
+        6.5,
+        7,
+        7.5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        30,
+        35,
+        40,
+        50
+      ]
+    },
+    "cascadeBuilderOpts.kfDoDCAFitterPreMinimV0": "1",
+    "v0BuilderOpts.mc_findableDetachedV0": "0",
+    "trackPropagation.useTrkPid": "0",
+    "trackTuner.nameFileQoverPt": "",
+    "cascadeBuilderOpts.kfUseCascadeMassConstraint": "0",
+    "mc_findableMode": "0"
+  },
+  "track-to-collision-association": {
+    "timeMargin": "500",
+    "maxPvContributorsForLowMultReassoc": "10",
+    "bcWindowForOneSigma": "60",
+    "usePVAssociation": "1",
+    "processStandardAssoc": "0",
+    "processAssocWithTime": "1",
+    "nSigmaForTimeCompat": "4",
+    "includeUnassigned": "1",
+    "fillTableOfCollIdsPerTrack": "1",
+    "setTrackSelections": "1"
+  },
+  "pid-tpc-service": {
+    "pidTPC.pid-tiny-mu": "-1",
+    "pidTPC.pid-tiny-el": "-1",
+    "pidTPC.ccdb-timestamp": "0",
+    "pidTPC.enableNetworkOptimizations": "1",
+    "pidTPC.pid-full-ka": "-1",
+    "pidTPC.skipTPCOnly": "-1",
+    "pidTPC.pid-tiny-al": "-1",
+    "pidTPC.networkPathCCDB": "Analysis/PID/TPC/ML",
+    "pidTPC.useNetworkAl": "0",
+    "pidTPC.autofetchNetworks": "1",
+    "pidTPC.useNetworkEl": "1",
+    "processTracksIU": "0",
+    "pidTPC.ccdbPath": "Analysis/PID/TPC/Response",
+    "pidTPC.useNetworkMu": "0",
+    "pidTPC.enableTuneOnDataTable": "-1",
+    "pidTPC.pid-full-mu": "-1",
+    "pidTPC.networkPathLocally": "network.onnx",
+    "processTracksIUWithTracksQA": "0",
+    "pidTPC.pid-full-el": "-1",
+    "pidTPC.pid-tiny-pi": "-1",
+    "pidTPC.ccdb-path-grplhcif": "GLO/Config/GRPLHCIF",
+    "pidTPC.pid-tiny-tr": "-1",
+    "pidTPC.useNetworkDe": "0",
+    "pidTPC.pid-full-al": "-1",
+    "pidTPC.pid-tiny-he": "-1",
+    "pidTPC.useNetworkPr": "1",
+    "pidTPC.recoPass": "",
+    "pidTPC.pid-tiny-pr": "-1",
+    "pidTPC.useNetworkHe": "0",
+    "pidTPC.pid-tiny-de": "-1",
+    "pidTPC.useNetworkTr": "0",
+    "pidTPC.useNetworkPi": "1",
+    "pidTPC.pid-full-pi": "-1",
+    "pidTPC.useNetworkKa": "1",
+    "pidTPC.pid-full-he": "-1",
+    "pidTPC.pid-full-de": "-1",
+    "pidTPC.pid-full-tr": "-1",
+    "pidTPC.param-file": "",
+    "pidTPC.useCorrecteddEdx": "0",
+    "pidTPC.networkSetNumThreads": "0",
+    "pidTPC.pid-full-pr": "-1",
+    "pidTPC.pid-tiny-ka": "-1",
+    "pidTPC.networkBetaGammaCutoff": "0.45",
+    "pidTPC.devicesRequiringTPCOnlyPID": {
+      "values": [
+        "photon-conversion-builder",
+        "dalitz-selection"
+      ]
+    },
+    "pidTPC.useNetworkCorrection": "1",
+    "ccdburl": "http://alice-ccdb.cern.ch",
+    "pidTPC.savedEdxsCorrected": "-1",
+    "processTracksMCIU": "1"
+  },
+  "pid-tpc-qa-mc_pion": {
+    "maxEta": "0.8",
+    "pdgSign": "0",
+    "doPr": "0",
+    "doDe": "0",
+    "binsSignal": {
+      "values": [
+        6000,
+        0,
+        2000
+      ]
+    },
+    "checkPrimaries": "1",
+    "doTr": "0",
+    "binsPt": {
+      "values": [
+        2000,
+        0,
+        20
+      ]
+    },
+    "doHe": "0",
+    "doPi": "1",
+    "doKa": "0",
+    "nMinNumberOfContributors": "2",
+    "logAxis": "0",
+    "binsEta": {
+      "values": [
+        100,
+        -4,
+        4
+      ]
+    },
+    "doAl": "0",
+    "minEta": "-0.8",
+    "doMu": "0",
+    "doEl": "1",
+    "binsLength": {
+      "values": [
+        1000,
+        0,
+        3000
+      ]
+    },
+    "binsNsigma": {
+      "values": [
+        2000,
+        -30,
+        30
+      ]
+    }
+  },
+  "pid-tpc-qa-mc_kaon": {
+    "maxEta": "0.8",
+    "pdgSign": "0",
+    "doPr": "0",
+    "doDe": "0",
+    "binsSignal": {
+      "values": [
+        6000,
+        0,
+        2000
+      ]
+    },
+    "checkPrimaries": "1",
+    "doTr": "0",
+    "binsPt": {
+      "values": [
+        2000,
+        0,
+        20
+      ]
+    },
+    "doHe": "0",
+    "doPi": "0",
+    "doKa": "1",
+    "nMinNumberOfContributors": "2",
+    "logAxis": "0",
+    "binsEta": {
+      "values": [
+        100,
+        -4,
+        4
+      ]
+    },
+    "doAl": "0",
+    "minEta": "-0.8",
+    "doMu": "0",
+    "doEl": "1",
+    "binsLength": {
+      "values": [
+        1000,
+        0,
+        3000
+      ]
+    },
+    "binsNsigma": {
+      "values": [
+        2000,
+        -30,
+        30
+      ]
+    }
+  },
+  "pid-tpc-qa-mc_proton": {
+    "maxEta": "0.8",
+    "pdgSign": "0",
+    "doPr": "1",
+    "doDe": "0",
+    "binsSignal": {
+      "values": [
+        6000,
+        0,
+        2000
+      ]
+    },
+    "checkPrimaries": "1",
+    "doTr": "0",
+    "binsPt": {
+      "values": [
+        2000,
+        0,
+        20
+      ]
+    },
+    "doHe": "0",
+    "doPi": "0",
+    "doKa": "0",
+    "nMinNumberOfContributors": "2",
+    "logAxis": "0",
+    "binsEta": {
+      "values": [
+        100,
+        -4,
+        4
+      ]
+    },
+    "doAl": "0",
+    "minEta": "-0.8",
+    "doMu": "0",
+    "doEl": "1",
+    "binsLength": {
+      "values": [
+        1000,
+        0,
+        3000
+      ]
+    },
+    "binsNsigma": {
+      "values": [
+        2000,
+        -30,
+        30
+      ]
+    }
+  }
 }
